@@ -1,0 +1,57 @@
+<mujoco model="LieRect-Flow mug grasp">
+  <compiler angle="radian"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <visual>
+    <!-- 关闭多重采样，避免深度与分割在轮廓像素混入不同表面。 -->
+    <quality offsamples="0"/>
+  </visual>
+  <default>
+    <geom condim="4" friction="0.8 0.005 0.0001"/>
+    <joint damping="1" armature="0.005"/>
+    <position kp="1200" kv="6" ctrlrange="0 0.023" forcerange="-12 12"/>
+    <default class="pad">
+      <!-- 软夹垫用较高的绕法向扭转摩擦抵抗偏心杯身产生的重力矩。 -->
+      <geom friction="1.0 0.02 0.0001"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="0 -0.3 0.7" dir="0 0.3 -1"/>
+    <camera name="depth" pos="0.48 -0.50 0.45"
+            xyaxes="0.721 0.692 0 -0.367 0.382 0.848" fovy="40"/>
+    <!-- 桌面上表面为 z=0，杯体坐标原点位于杯身中心。 -->
+    <geom name="table" type="box" pos="0 0 -0.025" size="0.45 0.45 0.025"
+          rgba="0.53 0.49 0.43 1"/>
+    <body name="mug" pos="0 0 0.0505">
+      <freejoint name="mug_free"/>
+      <!-- 保持合成数据的外部尺寸，使用实心圆柱和实心柄作碰撞近似。 -->
+      <geom name="mug_body" type="cylinder" size="0.04 0.05" mass="0.18"
+            rgba="0.15 0.48 0.57 1"/>
+      <geom name="mug_handle" type="box" pos="0.055 0 0" size="0.015 0.008 0.03"
+            mass="0.02" rgba="0.15 0.48 0.57 1"/>
+    </body>
+    <!-- mocap 给定目标位姿。焊接约束驱动真实自由刚体手掌，接触求解使用其速度。 -->
+    <body name="gripper_target" mocap="true" pos="0 0 0.35"/>
+    <body name="gripper" pos="0 0 0.35" gravcomp="1">
+      <freejoint name="gripper_free"/>
+      <geom name="palm" type="box" pos="-0.04 0 0" size="0.009 0.039 0.014"
+            mass="0.15"/>
+      <body name="left_finger" pos="0 0.03 0">
+        <joint name="left_slide" type="slide" axis="0 -1 0" range="0 0.025"/>
+        <geom name="left_pad" class="pad" type="box" pos="-0.011 0 0" size="0.023 0.004 0.013"
+              mass="0.025"/>
+      </body>
+      <body name="right_finger" pos="0 -0.03 0">
+        <joint name="right_slide" type="slide" axis="0 1 0" range="0 0.025"/>
+        <geom name="right_pad" class="pad" type="box" pos="-0.011 0 0" size="0.023 0.004 0.013"
+              mass="0.025"/>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <weld body1="gripper_target" body2="gripper" solref="0.008 1"/>
+  </equality>
+  <actuator>
+    <position name="left_close" joint="left_slide"/>
+    <position name="right_close" joint="right_slide"/>
+  </actuator>
+</mujoco>
