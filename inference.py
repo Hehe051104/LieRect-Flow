@@ -6,23 +6,21 @@ from datasets.synthetic_grasp import generate_asymmetric_mug_batch
 
 
 @torch.no_grad()
-def evaluate_ode_steps(
+def integrate_pose(
     model: SE3EquivariantVectorField,
     points_world: torch.Tensor,
-    R_1: torch.Tensor,
-    p_1: torch.Tensor,
+    R_curr: torch.Tensor,
+    p_curr: torch.Tensor,
     num_steps: int,
     use_midpoint: bool = True,
 ):
-    """
-    沿预测速度场执行 num_steps 步流形积分，计算最终抓取位置误差与姿态误差。
-    use_midpoint=True 时采用流形二阶中点法（RK2），消除一阶欧拉法在旋转时的滞后漂移。
-    """
+    """从调用者提供的起点积分，返回终点位姿，积分过程无需专家真值。"""
     batch_size = points_world.shape[0]
     device = points_world.device
 
-    # 从目标前方局部扇形区采样随机初始位姿
-    R_curr, p_curr = sample_local_se3_noise(R_1, p_1, trans_scale=0.15, rot_scale=0.5)
+    # 一步时只查询一次速度，多步默认使用流形中点法。
+    if num_steps < 1:
+        raise ValueError("积分步数必须大于零")
     dt = 1.0 / num_steps
 
     for i in range(num_steps):
@@ -42,6 +40,22 @@ def evaluate_ode_steps(
             # 标准一阶欧拉步进
             R_curr, p_curr = se3_euler_step(R_curr, p_curr, v_1, omega_1, dt)
 
+    return R_curr, p_curr
+
+
+@torch.no_grad()
+def evaluate_ode_steps(
+    model: SE3EquivariantVectorField,
+    points_world: torch.Tensor,
+    R_1: torch.Tensor,
+    p_1: torch.Tensor,
+    num_steps: int,
+    use_midpoint: bool = True,
+):
+    """保留 Phase 1 的专家附近初始化与几何评估口径。"""
+    R_0, p_0 = sample_local_se3_noise(R_1, p_1, trans_scale=0.15, rot_scale=0.5)
+    R_curr, p_curr = integrate_pose(model, points_world, R_0, p_0, num_steps, use_midpoint)
+    # 位置误差以毫米报告，姿态误差取相对旋转的测地线角度。
     pos_err_mm = torch.norm(p_curr - p_1, dim=-1).mean().item() * 1000.0
     delta_R = torch.matmul(R_curr.transpose(-1, -2), R_1)
     rot_err_rad = torch.norm(so3_log(delta_R), dim=-1)

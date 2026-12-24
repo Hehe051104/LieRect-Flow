@@ -157,13 +157,47 @@ def main():
     parser.add_argument("--yaw-deg", type=float, default=0, help="杯子的初始偏航角（度）")
     parser.add_argument("--offset-y-mm", type=float, default=0, help="抓取目标沿世界 Y 的偏移（毫米）")
     parser.add_argument("--headless", action="store_true", help="运行批量检查用的无头模式")
+    parser.add_argument("--policy", choices=("expert", "prior", "phase1", "tuned"), default="expert",
+                        help="选择专家、深度先验、原模型或深度微调模型")
+    parser.add_argument("--show-points", action="store_true", help="叠加抓取开始时的 512 个深度点")
     args = parser.parse_args()
     env = MugGraspEnv()
+    model = None
+    if args.policy in ("phase1", "tuned"):
+        import torch
+        from sim.depth_policy import BASE, WEIGHTS, load_model
 
-    def run_trial():
+        # 演示和盲测读取相同权重，网络仅负责积分目标位姿。
+        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        model = load_model(BASE if args.policy == "phase1" else WEIGHTS, device)
+
+    def run_trial(window=None):
         # 每次回放从相同的桌面摆放开始，仅按参数移动抓取目标。
         env.reset(yaw=np.deg2rad(args.yaw_deg))
-        rotation, position = env.expert_pose()
+        observation = None
+        if args.policy != "expert" or args.show_points:
+            from sim.depth_policy import observe, predict
+
+            observation = observe(env, np.random.default_rng(8105))
+            print(f"深度先验检测到杯柄突出部 {observation[3]}", flush=True)
+        if args.policy == "expert":
+            rotation, position = env.expert_pose()
+        elif model is None:
+            rotation, position = observation[1:3]
+        else:
+            rotation, position = predict(model, observation)
+        if window is not None and args.show_points:
+            # 青色点固定在抓取开始时的观测坐标，可对照杯子抬起后的位置。
+            with window.lock():
+                scene = window.user_scn
+                points = observation[0][:scene.maxgeom]
+                scene.ngeom = len(points)
+                for index, point in enumerate(points):
+                    mujoco.mjv_initGeom(
+                        scene.geoms[index], mujoco.mjtGeom.mjGEOM_SPHERE,
+                        np.full(3, 0.0012), point.astype(np.float64), np.eye(3).ravel(),
+                        np.array([0.05, 0.9, 1.0, 0.85], dtype=np.float32),
+                    )
         position[1] += args.offset_y_mm / 1000
         return env.grasp(rotation, position)
 
@@ -208,7 +242,7 @@ def main():
                         sleep(max(0, start_time + 2 * env.data.time - monotonic()))
 
                 env.on_step = show_step
-                result = run_trial()
+                result = run_trial(window)
                 print(f"抓取结果 {result}", flush=True)
                 # 保持在最终画面，等待用户观察、转动相机或按键重放。
                 while window.is_running() and not replay.wait(0.03):
