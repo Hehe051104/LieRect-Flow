@@ -1,0 +1,44 @@
+<mujoco>
+  <!-- 自建 6R 机械臂。两个长连杆负责够取，三轴腕部负责对准杯柄。 -->
+  <worldbody>
+    <body name="arm_base" pos="0.41 0.13 0" quat="0 0 0 1">
+      <geom type="cylinder" pos="0 0 0.038" size="0.055 0.038" rgba="0.17 0.20 0.25 1"/>
+      <body name="arm_turret" pos="0 0 0.077" gravcomp="1">
+        <joint name="base_yaw" type="hinge" axis="0 0 1" range="-2.8 2.8"/>
+        <geom type="cylinder" pos="0 0 0.044" size="0.034 0.044" mass="0.7" rgba="0.3 0.37 0.46 1"/>
+        <body name="arm_upper" pos="0 0 0.092" gravcomp="1">
+          <joint name="shoulder" type="hinge" axis="0 1 0" range="-2.6 1.4"/>
+          <geom type="capsule" fromto="0 0 0 0.21 0 0" size="0.024" mass="0.8" rgba="0.26 0.59 0.85 1"/>
+          <body name="arm_fore" pos="0.21 0 0" gravcomp="1">
+            <joint name="elbow" type="hinge" axis="0 1 0" range="-0.1 2.8"/>
+            <geom type="capsule" fromto="0 0 0 0.19 0 0" size="0.019" mass="0.55" rgba="0.26 0.59 0.85 1"/>
+            <body name="arm_wrist" pos="0.19 0 0" gravcomp="1">
+              <joint name="wrist_pitch" type="hinge" axis="0 1 0" range="-2.8 2.8"/>
+              <geom type="sphere" size="0.021" mass="0.15" rgba="0.85 0.56 0.24 1"/>
+              <body name="arm_roll" pos="0.023 0 0" gravcomp="1">
+                <joint name="wrist_roll" type="hinge" axis="1 0 0" range="-2.8 2.8"/>
+                <geom type="sphere" size="0.016" mass="0.10" rgba="0.85 0.56 0.24 1"/>
+                <body name="arm_yaw" pos="0.023 0 0" gravcomp="1">
+                  <joint name="wrist_yaw" type="hinge" axis="0 0 1" range="-2.8 2.8"/>
+                  <geom type="capsule" fromto="0 0 0 0.033 0 0" size="0.013"
+                        mass="0.12" rgba="0.85 0.56 0.24 1"/>
+                  <body name="arm_tool" pos="0.071 0 0" gravcomp="1">
+                    <site name="tool_center" size="0.004" rgba="1 0.7 0 0.75"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="drive_base" joint="base_yaw" kp="650" kv="22" ctrlrange="-2.8 2.8" forcerange="-55 55"/>
+    <position name="drive_shoulder" joint="shoulder" kp="850" kv="30" ctrlrange="-2.6 1.4" forcerange="-65 65"/>
+    <position name="drive_elbow" joint="elbow" kp="750" kv="22" ctrlrange="-0.1 2.8" forcerange="-55 55"/>
+    <position name="drive_pitch" joint="wrist_pitch" kp="600" kv="15" ctrlrange="-2.8 2.8" forcerange="-25 25"/>
+    <position name="drive_roll" joint="wrist_roll" kp="400" kv="10" ctrlrange="-2.8 2.8" forcerange="-20 20"/>
+    <position name="drive_yaw" joint="wrist_yaw" kp="450" kv="10" ctrlrange="-2.8 2.8" forcerange="-20 20"/>
+  </actuator>
+</mujoco>

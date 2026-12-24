@@ -10,26 +10,29 @@ import numpy as np
 
 
 class MugGraspEnv:
-    def __init__(self, on_step=None):
+    def __init__(self, on_step=None, model=None):
         # model 存放场景常量，data 存放当前仿真状态和控制量。
-        self.model = mujoco.MjModel.from_xml_path(str(Path(__file__).with_name("mug_grasp.xml")))
+        self.model = model if model is not None else mujoco.MjModel.from_xml_path(
+            str(Path(__file__).with_name("mug_grasp.xml"))
+        )
         self.data = mujoco.MjData(self.model)
         self.mug_qpos = self.model.joint("mug_free").qposadr[0]
-        self.mocap_id = self.model.body("gripper_target").mocapid[0]
-        self.gripper_qpos = self.model.joint("gripper_free").qposadr[0]
         self.mug_geoms = {self.model.geom(name).id for name in ("mug_body", "mug_handle")}
         self.pad_geoms = {self.model.geom(name).id for name in ("left_pad", "right_pad")}
         self.renderer = None
         # 演示时每个物理步可以通知查看器，批量运行时保持快速步进。
         self.on_step = on_step
 
-    def reset(self, x=0.0, y=0.0, yaw=0.0):
+    def reset(self, x=0.0, y=0.0, yaw=0.0, initialize=None):
         """重置桌面摆放的平移与偏航角，再让水杯在重力下落稳。"""
         mujoco.mj_resetData(self.model, self.data)
         pose = self.data.qpos[self.mug_qpos:self.mug_qpos + 7]
         pose[:2] = (x, y)
         # 自由关节使用 xyz 位置和 wxyz 四元数，yaw 的单位是弧度。
         pose[3:] = (np.cos(yaw / 2), 0, 0, np.sin(yaw / 2))
+        # 机械臂在杯子落稳前设置待机关节位置和保持指令。
+        if initialize is not None:
+            initialize()
         self._step(0.4)
 
     def expert_pose(self):
@@ -78,15 +81,18 @@ class MugGraspEnv:
     def grasp(self, rotation, position):
         """执行接近、闭合、抬起和保持，并返回成功判据与诊断量。"""
         self.data.ctrl[:] = 0
+        # 悬浮夹爪用 mocap 驱动。关节机械臂复用观察和成功判据。
+        mocap_id = self.model.body("gripper_target").mocapid[0]
+        gripper_qpos = self.model.joint("gripper_free").qposadr[0]
         position = np.asarray(position, dtype=np.float64)
         # 预抓取点位于目标局部 -X 方向，接近过程沿局部 +X。
         start = position - 0.08 * rotation[:, 0]
         quaternion = np.empty(4)
         mujoco.mju_mat2Quat(quaternion, np.ascontiguousarray(rotation, dtype=np.float64).reshape(9))
-        self.data.mocap_pos[self.mocap_id] = start
-        self.data.mocap_quat[self.mocap_id] = quaternion
+        self.data.mocap_pos[mocap_id] = start
+        self.data.mocap_quat[mocap_id] = quaternion
         # 仅在预抓取初始化时直接设置手掌状态，后续运动交给物理约束。
-        pose = self.data.qpos[self.gripper_qpos:self.gripper_qpos + 7]
+        pose = self.data.qpos[gripper_qpos:gripper_qpos + 7]
         pose[:3] = start
         pose[3:] = quaternion
         self._step(0.08)
@@ -96,6 +102,9 @@ class MugGraspEnv:
         self.data.ctrl[:] = 0.023
         self._step(0.35)
         self._move(position, position + [0, 0, 0.15], 0.75)
+        return self._hold_result(initial_z)
+
+    def _hold_result(self, initial_z):
         # 每隔 20 ms 检查一次，在 0.4 秒保持期统计最小杯体抬升量。
         min_lift = float("inf")
         bilateral_hold = True
@@ -124,10 +133,11 @@ class MugGraspEnv:
     def _move(self, start, end, duration):
         # 三次插值使接近和抬升的起止速度为零。
         steps = round(duration / self.model.opt.timestep)
+        mocap_id = self.model.body("gripper_target").mocapid[0]
         for index in range(1, steps + 1):
             u = index / steps
             alpha = u * u * (3 - 2 * u)
-            self.data.mocap_pos[self.mocap_id] = start + alpha * (end - start)
+            self.data.mocap_pos[mocap_id] = start + alpha * (end - start)
             mujoco.mj_step(self.model, self.data)
             if self.on_step is not None:
                 self.on_step()
@@ -155,13 +165,27 @@ class MugGraspEnv:
 def main():
     parser = argparse.ArgumentParser(description="观察悬浮平行夹爪的专家抓杯过程")
     parser.add_argument("--yaw-deg", type=float, default=0, help="杯子的初始偏航角（度）")
+    parser.add_argument("--x-mm", type=float, default=0, help="杯子沿世界 X 的摆放偏移（毫米）")
+    parser.add_argument("--y-mm", type=float, default=0, help="杯子沿世界 Y 的摆放偏移（毫米）")
     parser.add_argument("--offset-y-mm", type=float, default=0, help="抓取目标沿世界 Y 的偏移（毫米）")
     parser.add_argument("--headless", action="store_true", help="运行批量检查用的无头模式")
-    parser.add_argument("--policy", choices=("expert", "prior", "phase1", "tuned"), default="expert",
+    parser.add_argument("--arm", action="store_true", help="使用带六个旋转关节的机械臂")
+    parser.add_argument("--policy", choices=("expert", "prior", "phase1", "tuned"),
                         help="选择专家、深度先验、原模型或深度微调模型")
     parser.add_argument("--show-points", action="store_true", help="叠加抓取开始时的 512 个深度点")
     args = parser.parse_args()
-    env = MugGraspEnv()
+    # 悬浮夹爪保留专家演示入口，机械臂默认实际执行微调策略。
+    args.policy = args.policy or ("tuned" if args.arm else "expert")
+    controller = None
+    if args.arm:
+        from sim.arm_control import ArmController, arm_model
+
+        env = MugGraspEnv(model=arm_model())
+        controller = ArmController(env)
+    else:
+        env = MugGraspEnv()
+    placement = (args.x_mm / 1000, args.y_mm / 1000, np.deg2rad(args.yaw_deg))
+    executor = controller if controller is not None else env
     model = None
     if args.policy in ("phase1", "tuned"):
         import torch
@@ -173,7 +197,7 @@ def main():
 
     def run_trial(window=None):
         # 每次回放从相同的桌面摆放开始，仅按参数移动抓取目标。
-        env.reset(yaw=np.deg2rad(args.yaw_deg))
+        executor.reset(*placement)
         observation = None
         if args.policy != "expert" or args.show_points:
             from sim.depth_policy import observe, predict
@@ -199,12 +223,12 @@ def main():
                         np.array([0.05, 0.9, 1.0, 0.85], dtype=np.float32),
                     )
         position[1] += args.offset_y_mm / 1000
-        return env.grasp(rotation, position)
+        return executor.grasp(rotation, position)
 
     try:
         if args.headless:
             # 无头模式顺带验证点云渲染，显式通过 MUJOCO_GL 选择后端。
-            env.reset(yaw=np.deg2rad(args.yaw_deg))
+            executor.reset(*placement)
             points = env.points_world()
             print(f"可见杯面点数 {len(points)}", flush=True)
             result = run_trial()
@@ -224,8 +248,8 @@ def main():
         with viewer.launch_passive(env.model, env.data, key_callback=handle_key) as window:
             # 把初始自由相机对准抓取区域，人仍可以拖动和缩放。
             with window.lock():
-                window.cam.lookat[:] = (0.03, 0, 0.10)
-                window.cam.distance = 0.42
+                window.cam.lookat[:] = (0.19, 0.03, 0.15) if args.arm else (0.03, 0, 0.10)
+                window.cam.distance = 0.82 if args.arm else 0.42
                 window.cam.azimuth = 130
                 window.cam.elevation = -28
             print("MuJoCo 演示已打开。抓取完成后按 R 重放，关闭窗口退出。", flush=True)
