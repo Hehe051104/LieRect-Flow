@@ -1,0 +1,4466 @@
+{
+  "seed": 8104,
+  "records": [
+    {
+      "trial": 1,
+      "placement_m_rad": [
+        -0.1103043146070876,
+        0.10592325450708592,
+        1.6833206631191207
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 557.4142958798143,
+          "lift": 545.4437662040739
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8821566907819961,
+        "target_error_deg": 1.7519529893764325,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 559.7885635909523,
+          "lift": 547.852578359949
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 2,
+      "placement_m_rad": [
+        -0.085129719954193,
+        -0.016278931707224997,
+        1.6385563401477015
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 511.10637587137074,
+          "lift": 498.61736616585813
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.8671161292826333,
+        "target_error_deg": 2.732267764551394,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 518.3170165299119,
+          "lift": 505.4024743068908
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 3,
+      "placement_m_rad": [
+        0.027691657207458475,
+        0.035638856426277454,
+        -0.1941144989122412
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1029674759904966,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09101528949182411,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 299.77809438916677,
+          "lift": 277.69019717221573
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.640832762188458,
+        "target_error_deg": 0.6896052885911131,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10359778557200833,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09131442764066218,
+        "tracking_deg": 0.020017304957469256,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 301.0807950842965,
+          "lift": 278.2601803990554
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 4,
+      "placement_m_rad": [
+        -0.08503658144050974,
+        -0.11593045548882093,
+        0.2867798675712483
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10340697406773137,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19885914148401468,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 435.6710004099381,
+          "lift": 420.2799423775826
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.3836213268707175,
+        "target_error_deg": 0.9165291274680025,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10345852116942435,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19904418086721323,
+        "tracking_deg": 0.031114532492546875,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 436.04485561479345,
+          "lift": 420.6115436683906
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 5,
+      "placement_m_rad": [
+        -0.06791446342513116,
+        -0.05731434335161273,
+        -0.18567636511251484
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10308306538770617,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17282747202462773,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 421.3584742974009,
+          "lift": 406.14986888331504
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.533545113698986,
+        "target_error_deg": 1.48129994367394,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10368532284120577,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17310119093598542,
+        "tracking_deg": 0.028229466750962814,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 421.66900685679343,
+          "lift": 405.68838085343964
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 6,
+      "placement_m_rad": [
+        -0.03534031320765341,
+        -0.11182950751410752,
+        -0.35446607854329626
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 445.04112171765576,
+          "lift": 430.56689164023476
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.636865714906413,
+        "target_error_deg": 1.0627250564511412,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 445.7696263046343,
+          "lift": 430.6858296342697
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 7,
+      "placement_m_rad": [
+        -0.033919758097110245,
+        0.06710090867902202,
+        -1.3048549451959122
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 468.72658388607186,
+          "lift": 454.2589157004956
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.2797882125807956,
+        "target_error_deg": 0.27494449586247866,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 467.40946800819506,
+          "lift": 453.04712762677985
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 8,
+      "placement_m_rad": [
+        0.09767822188699476,
+        0.09851726608055669,
+        0.07819263595901482
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 214.16693917205095,
+          "lift": 179.99488226121247
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1354986694268479,
+        "target_error_deg": 0.5856842101129505,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 214.11336223522255,
+          "lift": 180.62183111668637
+        },
+        "contact_penetration_mm": {},
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 9,
+      "placement_m_rad": [
+        -0.0717945049994288,
+        0.026410769593991995,
+        2.781295042323892
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 600.3716687019842,
+          "lift": 589.554590566639
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 22.225812092080105,
+        "target_error_deg": 17.985425884455186,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 623.0929244284789,
+          "lift": 612.3921087018722
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 10,
+      "placement_m_rad": [
+        -0.00032527374114779684,
+        0.004975696631352958,
+        1.2215024210472851
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10352812509317652,
+        "bilateral_hold": true,
+        "tracking_mm": 0.23298457357951882,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 384.2041286438858,
+          "lift": 366.8920992634655
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0442963306805901,
+        "target_error_deg": 0.7939441853665878,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10345910274465009,
+        "bilateral_hold": true,
+        "tracking_mm": 0.23346867790576353,
+        "tracking_deg": 0.022294293067201546,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 382.78278601999625,
+          "lift": 365.1054801986369
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 11,
+      "placement_m_rad": [
+        0.04131645445333951,
+        0.058639419352297384,
+        -2.2975917116970064
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 507.5322280558618,
+          "lift": 494.40911669554066
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1206794119240455,
+        "target_error_deg": 2.1971415552290496,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 504.8238042617048,
+          "lift": 491.5520754244154
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 12,
+      "placement_m_rad": [
+        0.029472867588172913,
+        -0.10559919872553633,
+        2.480313337365562
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 507.61559196832286,
+          "lift": 494.23925903492966
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 9.292090245341203,
+        "target_error_deg": 9.087160374446185,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 524.7076242814209,
+          "lift": 511.9560618259263
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 13,
+      "placement_m_rad": [
+        -0.03961937841546867,
+        0.06195311573724463,
+        -2.4650199628029874
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 587.8065350483192,
+          "lift": 576.4036560449226
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9670955514694897,
+        "target_error_deg": 1.2182796818067518,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 588.577867555459,
+          "lift": 577.2346084093051
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 14,
+      "placement_m_rad": [
+        -0.09352244062833445,
+        -0.08352709016497284,
+        -0.6145076375805245
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 502.7462347809076,
+          "lift": 489.5486485634584
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.7469886734905002,
+        "target_error_deg": 0.4178363791576065,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 503.37294613351526,
+          "lift": 490.06531798030295
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 15,
+      "placement_m_rad": [
+        -0.03487050340555303,
+        0.02780476666303791,
+        1.8699751114050365
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 550.25506904604,
+          "lift": 537.9291418394719
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 28.447243356471127,
+        "target_error_deg": 25.959315147975634,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 500.13856175200954,
+          "lift": 486.74142558043474
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 16,
+      "placement_m_rad": [
+        0.09276824218590612,
+        0.013805904092540539,
+        1.1200206989429642
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.104483086591076,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06764902176053174,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 283.67758299318746,
+          "lift": 259.03557914816844
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3571437321094528,
+        "target_error_deg": 1.2215465339368348,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1033425060106902,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06753157871726535,
+        "tracking_deg": 0.016286321707593553,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 284.20126933002973,
+          "lift": 259.9016805477506
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 17,
+      "placement_m_rad": [
+        -0.002131659725848431,
+        -0.03527312886622418,
+        -2.3533154297832293
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 583.797379940711,
+          "lift": 572.8028042691142
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1766820917558862,
+        "target_error_deg": 1.1545191323935617,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 583.7613059975998,
+          "lift": 572.3215191160693
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 18,
+      "placement_m_rad": [
+        0.11675844059218579,
+        -0.10835305916980059,
+        -1.1946192228723531
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 456.4057811512675,
+          "lift": 441.69860054167407
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.975850666797809,
+        "target_error_deg": 0.42115365983433667,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 454.40196478356313,
+          "lift": 439.6087012747557
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 19,
+      "placement_m_rad": [
+        -0.09630887540302302,
+        0.1089700749025263,
+        -2.363702882511242
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 622.8356074163656,
+          "lift": 612.1704080771037
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.0279518963756678,
+        "target_error_deg": 2.01888209407263,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 625.7822745694242,
+          "lift": 615.124730883798
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 20,
+      "placement_m_rad": [
+        -0.05184836113960435,
+        -0.05205580681558199,
+        2.487146442706856
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 574.6322463490255,
+          "lift": 563.1242609159921
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 9.642616521430979,
+        "target_error_deg": 9.320512111980628,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 590.467769875391,
+          "lift": 579.1662628321851
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 21,
+      "placement_m_rad": [
+        0.07165412925661957,
+        0.11209105094556396,
+        0.28951548634771207
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10404590946207408,
+        "bilateral_hold": true,
+        "tracking_mm": 0.061374464402989666,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 239.64461715985985,
+          "lift": 210.84607517840067
+        },
+        "contact_penetration_mm": {
+          "self": 6.999229727081155
+        },
+        "target_error_mm": 1.8519996068624236,
+        "target_error_deg": 2.3570282429009537,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10313056790814688,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06135117255488607,
+        "tracking_deg": 0.01617551367495853,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 240.5755219923434,
+          "lift": 211.31883165164473
+        },
+        "contact_penetration_mm": {
+          "self": 6.385111748552042
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 22,
+      "placement_m_rad": [
+        0.07903730828657093,
+        -0.07971150707139601,
+        1.1848506837488806
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10455305735377324,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09251901457367623,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 311.1276699819909,
+          "lift": 289.456852392966
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.9927855402155683,
+        "target_error_deg": 2.5947141153452487,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10357750897707232,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09309127096912172,
+        "tracking_deg": 0.01993862444027913,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 315.3621587146949,
+          "lift": 293.65411260873
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 23,
+      "placement_m_rad": [
+        0.005222395096468074,
+        -0.04855322280253113,
+        2.373303847092343
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 529.2332724588231,
+          "lift": 516.4021295247228
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.7602431838108963,
+        "target_error_deg": 2.794501950468979,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 523.2860369169775,
+          "lift": 510.4992534656967
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 24,
+      "placement_m_rad": [
+        -0.08197272556404073,
+        -0.03591904141609975,
+        -1.2910322572052442
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 554.0000533456553,
+          "lift": 542.1457298339809
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9984944773895649,
+        "target_error_deg": 1.2617656610987233,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 555.5818026040632,
+          "lift": 543.5534383184879
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 25,
+      "placement_m_rad": [
+        -0.03326905616932166,
+        -0.08828581884146142,
+        -1.0580007588063642
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 517.8492144937256,
+          "lift": 505.0574186993544
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9230705838245119,
+        "target_error_deg": 0.6340675400184486,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 519.0375262821349,
+          "lift": 506.14222094302386
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 26,
+      "placement_m_rad": [
+        0.07669416691815026,
+        -0.11435478197824663,
+        -1.8271490999190911
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 540.2669872158473,
+          "lift": 527.917884205518
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.398463124915405,
+        "target_error_deg": 1.32004722808057,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 539.2296378327416,
+          "lift": 526.8253014682297
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 27,
+      "placement_m_rad": [
+        -0.06515297161871286,
+        0.06827614774840515,
+        -2.9586084217399353
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 626.4642458335495,
+          "lift": 615.0298130128106
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.358806938461739,
+        "target_error_deg": 0.9868144489360003,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 626.4253458206504,
+          "lift": 615.7814323300387
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 28,
+      "placement_m_rad": [
+        -0.1000940570009494,
+        -0.08646831867407426,
+        -1.953410347649284
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 668.3820473097827,
+          "lift": 658.5546587875508
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8508718371515308,
+        "target_error_deg": 0.8377339585690647,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 667.9566046508194,
+          "lift": 657.9825938796228
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 29,
+      "placement_m_rad": [
+        0.08028541879482085,
+        -0.10090275138407687,
+        1.7438675243564417
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10358339661859325,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20872666064890433,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 386.23132136582296,
+          "lift": 368.93274193851687
+        },
+        "contact_penetration_mm": {
+          "self": 2.7664056616232906
+        },
+        "target_error_mm": 0.9464718644124422,
+        "target_error_deg": 0.4414794459951462,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10333238184775975,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20906688112895525,
+        "tracking_deg": 0.02118091182889008,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 385.07273422732214,
+          "lift": 367.50520332187176
+        },
+        "contact_penetration_mm": {
+          "self": 2.5516269080096374
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 30,
+      "placement_m_rad": [
+        0.01154340324237349,
+        0.09275749806186506,
+        -2.611009810906155
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 537.7075315360706,
+          "lift": 524.9518564475286
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 4.402381357321737,
+        "target_error_deg": 2.954203613461079,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 539.8549868436006,
+          "lift": 527.4680780045032
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 31,
+      "placement_m_rad": [
+        -0.11511843955614909,
+        0.016307877472708315,
+        1.0994899273301009
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 477.0169655302113,
+          "lift": 462.1622094745301
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.0600181980896353,
+        "target_error_deg": 1.0738587517024567,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 478.47577188885003,
+          "lift": 464.4569695751663
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 32,
+      "placement_m_rad": [
+        -0.11284369026634897,
+        0.08496715088677931,
+        0.02538335192427965
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10462199112087589,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17594422379970437,
+        "tracking_deg": 0.016333468997021622,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 406.26417627151324,
+          "lift": 390.96804055221514
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.6989353523874424,
+        "target_error_deg": 2.040479431312243,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1037655316724736,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17573311031802025,
+        "tracking_deg": 0.028812223784942016,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 406.9151444976145,
+          "lift": 390.33208267009667
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 33,
+      "placement_m_rad": [
+        -0.055031322774475394,
+        0.05794628164093596,
+        0.6326670128913059
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10434427988002785,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13972034516924636,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 372.2870010250446,
+          "lift": 355.2749992501354
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.2562523756093884,
+        "target_error_deg": 1.568180904509388,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10375346320032451,
+        "bilateral_hold": true,
+        "tracking_mm": 0.14017745763395592,
+        "tracking_deg": 0.02519965032352132,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 374.85488701909566,
+          "lift": 356.78390708148567
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 34,
+      "placement_m_rad": [
+        0.06398815154782814,
+        -0.04200373524821639,
+        0.500221926160326
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10463189030978826,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08498721343955759,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 277.3412520681942,
+          "lift": 253.02059803303067
+        },
+        "contact_penetration_mm": {
+          "self": 1.506143544254112
+        },
+        "target_error_mm": 0.6296773672270719,
+        "target_error_deg": 2.3819038337200906,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10349477530208517,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08458326078537899,
+        "tracking_deg": 0.01953577050506943,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 277.4063600051552,
+          "lift": 252.45542551170834
+        },
+        "contact_penetration_mm": {
+          "self": 1.769231929001986
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 35,
+      "placement_m_rad": [
+        -0.0018516669369882804,
+        0.027010780072351054,
+        1.4807752007759198
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10307028951732031,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20823799225995418,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 422.2387071051089,
+          "lift": 406.23138420707295
+        },
+        "contact_penetration_mm": {
+          "self": 5.465891231095223
+        },
+        "target_error_mm": 2.439151122311509,
+        "target_error_deg": 1.848579529787054,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10327802383288492,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20855785592528694,
+        "tracking_deg": 0.023049833447827375,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 418.25517579706474,
+          "lift": 402.1380934339249
+        },
+        "contact_penetration_mm": {
+          "self": 4.681158485051032
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 36,
+      "placement_m_rad": [
+        -0.07466950469630905,
+        0.11360724314341986,
+        0.8996926312600921
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10416441414419972,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1593380588680478,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 423.15146657115065,
+          "lift": 407.98464149591115
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.3534743990980194,
+        "target_error_deg": 1.8363600567728973,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1035397507891809,
+        "bilateral_hold": true,
+        "tracking_mm": 0.16036010002220052,
+        "tracking_deg": 0.02657907643366791,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 427.0518032837822,
+          "lift": 411.28415072346286
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 37,
+      "placement_m_rad": [
+        0.09361374178176524,
+        0.051510197998508256,
+        -2.4643289985695023
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 467.06900504687064,
+          "lift": 453.59408217980564
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1730480424575878,
+        "target_error_deg": 1.4869979205512118,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 468.3834030249476,
+          "lift": 454.0517452390314
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 38,
+      "placement_m_rad": [
+        -0.03949499403659856,
+        -0.07213051931182339,
+        2.880669424696018
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 575.9890325651302,
+          "lift": 564.2021268983044
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 29.920860591428614,
+        "target_error_deg": 26.593336583813105,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 616.0616085429656,
+          "lift": 605.2362667160583
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 39,
+      "placement_m_rad": [
+        -0.03223108568322741,
+        -0.004252499393925899,
+        0.025205499403731402
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10372669818194673,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1315958009548603,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 353.04959956711417,
+          "lift": 334.67706230996436
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8786530907792776,
+        "target_error_deg": 0.7428969126578565,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10374441284526413,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13172966594517627,
+        "tracking_deg": 0.024611025866369977,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 353.68082051173775,
+          "lift": 334.4678777100186
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 40,
+      "placement_m_rad": [
+        0.019757768930244557,
+        0.001484297484291866,
+        0.42747770925696793
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10422519615664536,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09873502558028575,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 301.13113428625405,
+          "lift": 277.7713197882125
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.8630696898227384,
+        "target_error_deg": 1.3951527784948772,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10362974556378915,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09854804804364818,
+        "tracking_deg": 0.021193456896010442,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 300.64243922925755,
+          "lift": 277.786740525535
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 41,
+      "placement_m_rad": [
+        -0.034773686389619474,
+        -0.009515452558850751,
+        0.893258524226888
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10485463585810675,
+        "bilateral_hold": true,
+        "tracking_mm": 0.14022444364818215,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 382.03487795314226,
+          "lift": 364.53618449527653
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7520554257984458,
+        "target_error_deg": 0.5275905731878927,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1037316309388315,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1392170502009425,
+        "tracking_deg": 0.02494608576029253,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 380.19890951265666,
+          "lift": 362.39919810370554
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 42,
+      "placement_m_rad": [
+        -0.02732310256474818,
+        0.09267533393496946,
+        0.6226619497084451
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1051620772985323,
+        "bilateral_hold": true,
+        "tracking_mm": 0.11953175756938769,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 347.3328730928195,
+          "lift": 328.0339553287622
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.811536708480033,
+        "target_error_deg": 2.1248375207645207,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10371559238374886,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12008866416307988,
+        "tracking_deg": 0.023097958772667748,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 350.37479705157546,
+          "lift": 330.97012142043206
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 43,
+      "placement_m_rad": [
+        -0.07026231536735802,
+        0.04872909768352657,
+        1.3503846098732257
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 471.7920260326132,
+          "lift": 456.67663561442765
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.209255115888878,
+        "target_error_deg": 1.2488213337165315,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 468.83085139372577,
+          "lift": 454.512155123704
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 44,
+      "placement_m_rad": [
+        0.013897411452992559,
+        0.023974502015031124,
+        -0.739888370808508
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10385967261896145,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22148287951500548,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 372.62923055947834,
+          "lift": 355.1608284773752
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.686776078445092,
+        "target_error_deg": 0.8440954093020744,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10334997008636418,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22014218021403836,
+        "tracking_deg": 0.021238104801726054,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 375.0800940806808,
+          "lift": 357.0223828586085
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 45,
+      "placement_m_rad": [
+        -0.0755227553698633,
+        -0.09422254005705592,
+        0.7061908398001173
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10448731387069753,
+        "bilateral_hold": true,
+        "tracking_mm": 0.185398375945291,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 424.0192625817992,
+          "lift": 408.1404379831768
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.184239240522435,
+        "target_error_deg": 3.4311642433935137,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10374005600493975,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18506006832672187,
+        "tracking_deg": 0.029650714301526663,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 422.63268781421056,
+          "lift": 406.6911695093197
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 46,
+      "placement_m_rad": [
+        -0.013191637250680607,
+        0.09278536661711437,
+        1.1525814717441403
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10444425760987888,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22011030816071855,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 396.8269222940888,
+          "lift": 379.9755095801324
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.171304342001617,
+        "target_error_deg": 0.8722047264814349,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1033768976037441,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2194765417778133,
+        "tracking_deg": 0.02243373837386264,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 396.42391607619845,
+          "lift": 379.38278117599134
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 47,
+      "placement_m_rad": [
+        0.09865678637051958,
+        -0.11691686558632378,
+        2.9030749187272518
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 514.0607549227304,
+          "lift": 501.7762888790153
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 7.298095220074293,
+        "target_error_deg": 5.169668896959755,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 506.96034366508013,
+          "lift": 493.7485166981933
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 48,
+      "placement_m_rad": [
+        -0.02364999622241687,
+        -0.03952821705668298,
+        -2.9582937028348764
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 610.8651353933981,
+          "lift": 600.0635596437301
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1894907859999386,
+        "target_error_deg": 2.2385826794324526,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 611.4428824976684,
+          "lift": 600.5341917495359
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 49,
+      "placement_m_rad": [
+        0.0002894827354552598,
+        -0.05240448590183561,
+        3.0457295242039955
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 582.8691322794061,
+          "lift": 571.636880585535
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1015753893648905,
+        "target_error_deg": 1.5857989160745571,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 583.0964762715121,
+          "lift": 571.6474494525517
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 50,
+      "placement_m_rad": [
+        -0.007654647842957413,
+        -0.007638799483253897,
+        -1.3939749003248147
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 494.6450528772745,
+          "lift": 481.4770133455539
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8748909638985487,
+        "target_error_deg": 0.7743718885082131,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 492.8879252324626,
+          "lift": 479.28324119769985
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 51,
+      "placement_m_rad": [
+        -0.08262633425269102,
+        -0.017690405026923775,
+        -1.1429889484364864
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 522.8324383946934,
+          "lift": 510.15911395502
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1631017841708835,
+        "target_error_deg": 2.0366330516640043,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 527.3832401578297,
+          "lift": 514.6955422474543
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 52,
+      "placement_m_rad": [
+        -0.10976445821802477,
+        0.042893463210023075,
+        1.4968301421687604
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 525.1347011690357,
+          "lift": 512.3300423276411
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.5582402223240157,
+        "target_error_deg": 0.27437783920538383,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 525.6847968296047,
+          "lift": 512.9570750130339
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 53,
+      "placement_m_rad": [
+        -0.02851371776371804,
+        -0.012212248381719637,
+        -0.17180510121515757
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10357681223508317,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13396567630791062,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 368.68046468995556,
+          "lift": 349.54749375508356
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8151991478223224,
+        "target_error_deg": 1.6155603694934406,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10373205664935281,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13373611905070748,
+        "tracking_deg": 0.024561005463567678,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 366.4440787631551,
+          "lift": 347.93729981208793
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 54,
+      "placement_m_rad": [
+        0.09706489813992561,
+        0.0921279298316329,
+        0.5453231954220787
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10395964562638008,
+        "bilateral_hold": true,
+        "tracking_mm": 0.05240901720333514,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 231.57440846325235,
+          "lift": 202.22245574188963
+        },
+        "contact_penetration_mm": {
+          "self": 4.447903893999349
+        },
+        "target_error_mm": 1.668082796347079,
+        "target_error_deg": 1.0419791757664694,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10302605392703634,
+        "bilateral_hold": true,
+        "tracking_mm": 0.052287867233219744,
+        "tracking_deg": 0.014416728391539452,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 232.19773020874973,
+          "lift": 201.73071788621317
+        },
+        "contact_penetration_mm": {
+          "self": 4.918501655345065
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 55,
+      "placement_m_rad": [
+        0.0046289593185268735,
+        0.02617014299091569,
+        -2.5132067341805078
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 561.5021066303386,
+          "lift": 549.7406464881542
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.314558206505909,
+        "target_error_deg": 0.6281003258513347,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 559.9974807039195,
+          "lift": 548.06284162081
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 56,
+      "placement_m_rad": [
+        -0.01592364316968807,
+        0.06536994648118907,
+        -1.8652903053173924
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 518.2157114756378,
+          "lift": 505.7948957345434
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8159376921488011,
+        "target_error_deg": 0.8372107368504245,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 518.3816758892835,
+          "lift": 505.46505222033625
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 57,
+      "placement_m_rad": [
+        0.060282884260007386,
+        0.10287041387025134,
+        2.7476623688444626
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 491.0913639931486,
+          "lift": 477.59844203956345
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9897596202539729,
+        "target_error_deg": 0.7970876813555148,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 490.63976412935546,
+          "lift": 476.9768259529981
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 58,
+      "placement_m_rad": [
+        -0.06872297389702803,
+        0.01947601257280257,
+        0.2617727288432934
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10277173863375931,
+        "bilateral_hold": true,
+        "tracking_mm": 0.14988317416064947,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 374.224964311851,
+          "lift": 355.61834797207365
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2352304760933601,
+        "target_error_deg": 0.5399613406464836,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10379382322137,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1507172074945631,
+        "tracking_deg": 0.026540509122457374,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 374.83322742493664,
+          "lift": 356.7623009175999
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 59,
+      "placement_m_rad": [
+        0.06423416572146387,
+        -0.0938934863706549,
+        -1.7550464207405392
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 530.2415136012033,
+          "lift": 518.0595906865008
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.6103117412551726,
+        "target_error_deg": 1.082293661944537,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 528.6477972020692,
+          "lift": 515.9878994696608
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 60,
+      "placement_m_rad": [
+        -0.013298404081608192,
+        -0.005009675447419509,
+        2.483639386804591
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 508.19001649180075,
+          "lift": 493.5309466886618
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 24.82385398465083,
+        "target_error_deg": 21.908517249827238,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 546.5661439813242,
+          "lift": 534.3368706170579
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 61,
+      "placement_m_rad": [
+        -0.08663703197974904,
+        0.03933692610721684,
+        -0.8250570369592145
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 462.31530527737266,
+          "lift": 447.52551433533085
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.029321603703011,
+        "target_error_deg": 0.32877937784853695,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 462.6005304560636,
+          "lift": 448.0829245146953
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 62,
+      "placement_m_rad": [
+        0.0751785884619961,
+        -0.11890490601005493,
+        2.4383877289504605
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 462.39448523185723,
+          "lift": 447.8069121042226
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 11.129950053073859,
+        "target_error_deg": 10.21301152717148,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 482.10220493342246,
+          "lift": 468.19251916771066
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 63,
+      "placement_m_rad": [
+        -0.0895635442985166,
+        0.09357461447329807,
+        -2.508362726547178
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 632.9947012255113,
+          "lift": 622.7478000832185
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1945765817698892,
+        "target_error_deg": 1.5856207695381217,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 631.6499044281043,
+          "lift": 621.0936304683386
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 64,
+      "placement_m_rad": [
+        0.10832214660449746,
+        -0.010808626715451464,
+        -1.3010916754703417
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "min_lift_m": 7.237568419790619e-07,
+        "bilateral_hold": false,
+        "tracking_mm": 24.30667884521077,
+        "tracking_deg": 19.76415149290614,
+        "bilateral_at_close": false,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 398.0155770631729,
+          "lift": 380.7234553547012
+        },
+        "contact_penetration_mm": {
+          "self": 5.666661115579407
+        },
+        "target_error_mm": 1.5493460827635914,
+        "target_error_deg": 1.1047015748583051,
+        "stage": "tracking",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "min_lift_m": 8.110300110941715e-07,
+        "bilateral_hold": false,
+        "tracking_mm": 24.95609194497441,
+        "tracking_deg": 20.30064243008097,
+        "bilateral_at_close": false,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 398.21606897253355,
+          "lift": 381.2466806114675
+        },
+        "contact_penetration_mm": {
+          "self": 5.667533341315244
+        },
+        "stage": "tracking",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 65,
+      "placement_m_rad": [
+        -0.03480222320881897,
+        0.021088243610679624,
+        -0.9581722045985033
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10304480975066213,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17296040301380747,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 40.0,
+          "height_mm": 70.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 443.3161403241426,
+          "lift": 428.94643454715606
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7926781563931493,
+        "target_error_deg": 0.6119619381972966,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10326024814417714,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18874072974771464,
+        "tracking_deg": 0.03144067377275579,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 40.0,
+          "height_mm": 70.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 443.90761680038275,
+          "lift": 428.756472647585
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 66,
+      "placement_m_rad": [
+        0.10791668555135164,
+        0.04692479808947031,
+        0.8101455597480602
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10283778337765007,
+        "bilateral_hold": true,
+        "tracking_mm": 0.05205984342296653,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 237.92317173092314,
+          "lift": 208.4801456777306
+        },
+        "contact_penetration_mm": {
+          "self": 1.939001079930027
+        },
+        "target_error_mm": 1.8660121075119296,
+        "target_error_deg": 1.841611978080621,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10306907126377984,
+        "bilateral_hold": true,
+        "tracking_mm": 0.052627321717472746,
+        "tracking_deg": 0.014301944363948372,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 240.4416544358551,
+          "lift": 211.17095498825344
+        },
+        "contact_penetration_mm": {
+          "self": 1.8893189862706736
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 67,
+      "placement_m_rad": [
+        -0.05981509256739123,
+        0.07655513387227664,
+        -1.9762880878746456
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 563.8968928332723,
+          "lift": 552.0671000311504
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2298927928155974,
+        "target_error_deg": 2.5516847258886695,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 565.7145141433024,
+          "lift": 553.9032909456138
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 68,
+      "placement_m_rad": [
+        0.06073005915478469,
+        0.05798221514451804,
+        2.2886782194329562
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 445.508547263693,
+          "lift": 428.69844399003347
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 8.179894197517157,
+        "target_error_deg": 5.8140955322192065,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 455.6212220742868,
+          "lift": 440.8761471190984
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 69,
+      "placement_m_rad": [
+        -0.06606231195206659,
+        -0.09298821297710178,
+        0.8305466722865087
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10567157144715326,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18062500069921522,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 420.9336737141139,
+          "lift": 405.71397696052753
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.4049499426039045,
+        "target_error_deg": 0.7600181866819962,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10372186487147099,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17949844294768014,
+        "tracking_deg": 0.029011379990909414,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 420.60551620931227,
+          "lift": 404.5868043976454
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 70,
+      "placement_m_rad": [
+        0.06526497068845902,
+        -0.0053550836995018,
+        2.8256990899441616
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 501.59841349455826,
+          "lift": 488.5753457917183
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 6.040716877445667,
+        "target_error_deg": 4.073457639820456,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 497.53239155383926,
+          "lift": 484.0642664776152
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 71,
+      "placement_m_rad": [
+        -0.07860100309620979,
+        -0.034858516256955324,
+        -2.4764379560550083
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 655.199617218728,
+          "lift": 645.216876380907
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.3693355750701213,
+        "target_error_deg": 1.4008309162731927,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 656.3932080850054,
+          "lift": 646.239210426084
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 72,
+      "placement_m_rad": [
+        0.025723544446250912,
+        0.010840910561832617,
+        -2.847879631200612
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 551.5684640084099,
+          "lift": 538.8492898320851
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.4780493018524656,
+        "target_error_deg": 1.689719254032701,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 551.3474536424143,
+          "lift": 539.2243338686225
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 73,
+      "placement_m_rad": [
+        0.04191320757089301,
+        0.111270046748764,
+        -1.3857059653788881
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1016117770918932,
+        "bilateral_hold": true,
+        "tracking_mm": 4.0169755442052475,
+        "tracking_deg": 3.3940387326511954,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 393.7706267826493,
+          "lift": 377.01818141664353
+        },
+        "contact_penetration_mm": {
+          "self": 5.654490798907419
+        },
+        "target_error_mm": 1.0685187044976225,
+        "target_error_deg": 0.5521619055238798,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10253625660033017,
+        "bilateral_hold": true,
+        "tracking_mm": 4.035127850457514,
+        "tracking_deg": 3.409871421945241,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 393.82652622091075,
+          "lift": 376.66700174745694
+        },
+        "contact_penetration_mm": {
+          "self": 5.654662208636025
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 74,
+      "placement_m_rad": [
+        -0.047861698129126704,
+        -0.05293440500640609,
+        -0.15981337646293525
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10314628615948532,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15744555384302353,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 402.2293345377336,
+          "lift": 384.83471076821036
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3989317229711629,
+        "target_error_deg": 1.0596016457913684,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10371804264521681,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15736117876857852,
+        "tracking_deg": 0.026745235074060413,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 400.9214014588884,
+          "lift": 384.0794633019077
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 75,
+      "placement_m_rad": [
+        0.06796758506959777,
+        0.09913539683932282,
+        -1.998984655330718
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 444.6629935742653,
+          "lift": 430.11012109163335
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2965806579890213,
+        "target_error_deg": 1.3469612028882134,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 443.72007578336013,
+          "lift": 428.55968641552874
+        },
+        "contact_penetration_mm": {},
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 76,
+      "placement_m_rad": [
+        -0.00556498892967415,
+        0.0749650682506243,
+        2.2364577957456113
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 507.405418748609,
+          "lift": 493.55520443198003
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 6.676209283061206,
+        "target_error_deg": 6.494990792075297,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 516.1737650467477,
+          "lift": 503.20697460179895
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 77,
+      "placement_m_rad": [
+        -0.02356973558589326,
+        -0.07853781206229486,
+        -0.23439135320659954
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1036419887770487,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15239404797646736,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 404.30101095617357,
+          "lift": 388.228914396359
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.423973911282641,
+        "target_error_deg": 1.2379526514386292,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10369531764690185,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1519793086816299,
+        "tracking_deg": 0.02602745253216316,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 403.2479677731533,
+          "lift": 386.5077844634863
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 78,
+      "placement_m_rad": [
+        -0.09584550711257206,
+        -0.029270093581040213,
+        2.783608339775573
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 619.2049487611415,
+          "lift": 608.8810341784558
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 25.49961071448722,
+        "target_error_deg": 22.5078249892924,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 653.9294908987962,
+          "lift": 643.7411265397086
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 79,
+      "placement_m_rad": [
+        -0.043170972328649304,
+        0.08215825693025952,
+        0.7066108441123715
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10482123984987333,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13173158415322156,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 367.57555271685703,
+          "lift": 349.9248547616001
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.5742205897972967,
+        "target_error_deg": 2.2409243892964614,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10372176313017668,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13234832565811777,
+        "tracking_deg": 0.024249612021494275,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 371.6456584272032,
+          "lift": 353.41212734508645
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 80,
+      "placement_m_rad": [
+        0.03450225853769798,
+        0.07070063469960902,
+        2.131874760576131
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 463.0668295095004,
+          "lift": 448.3243334055863
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1254649548301137,
+        "target_error_deg": 3.7423570824761985,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 466.7798988269196,
+          "lift": 452.3978771015403
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 81,
+      "placement_m_rad": [
+        0.06614188531071435,
+        -0.07465204646057609,
+        1.7818197272981582
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10436021336705573,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20444829385862467,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 395.58450447966413,
+          "lift": 379.36595449777894
+        },
+        "contact_penetration_mm": {
+          "self": 5.883141938775533
+        },
+        "target_error_mm": 2.206274362742492,
+        "target_error_deg": 1.1668421660756991,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10325104469639595,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20461596748129157,
+        "tracking_deg": 0.02146010688502306,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 397.4405324551436,
+          "lift": 380.4443817275018
+        },
+        "contact_penetration_mm": {
+          "self": 5.64743895945958
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 82,
+      "placement_m_rad": [
+        0.07708372534535357,
+        0.08643483312277894,
+        0.6666188707906264
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10424009424890054,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06221456304385351,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 254.344304781443,
+          "lift": 227.71153349760357
+        },
+        "contact_penetration_mm": {
+          "self": 0.891343605884002
+        },
+        "target_error_mm": 3.2794449756998274,
+        "target_error_deg": 2.6059714550921966,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10333099938571064,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06258214976252229,
+        "tracking_deg": 0.01594872554399389,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 258.6611542946152,
+          "lift": 231.6996599703352
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 83,
+      "placement_m_rad": [
+        -0.019754645673348656,
+        0.003466395912819553,
+        0.4418032143100423
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1050598504601005,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12242312272689318,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 336.6125262759021,
+          "lift": 316.54394276861
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.89911679729525,
+        "target_error_deg": 1.725662476808882,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10373656184280924,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12160703911291985,
+        "tracking_deg": 0.02367320440514999,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 336.12606252228477,
+          "lift": 315.8481057669603
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 84,
+      "placement_m_rad": [
+        -0.044634242696439105,
+        0.012213206999980492,
+        -0.7681391256798595
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10358760736474787,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15490425187886736,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 433.0796515112144,
+          "lift": 417.4065752301369
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.30355705551530027,
+        "target_error_deg": 0.7349486238274132,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10330987024413729,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15475020274635368,
+        "tracking_deg": 0.02579539380229045,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 431.9290478823509,
+          "lift": 416.3432379248831
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 85,
+      "placement_m_rad": [
+        0.08172872328163014,
+        0.053978976977863496,
+        -2.3548684459236706
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 473.3097713483731,
+          "lift": 459.30181865051674
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.974599000277039,
+        "target_error_deg": 1.7792466808842216,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 473.20592574501177,
+          "lift": 459.0196357123075
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 86,
+      "placement_m_rad": [
+        0.11990041531968151,
+        0.08894326195169386,
+        0.29217105300902046
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 198.9208413265161,
+          "lift": 163.36312268647472
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0401717079177508,
+        "target_error_deg": 1.016374287442242,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 199.33348659228386,
+          "lift": 162.82564861662888
+        },
+        "contact_penetration_mm": {},
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 87,
+      "placement_m_rad": [
+        0.09131913875880693,
+        0.011369035894410684,
+        1.3206963058023486
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10337798333707704,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22029781979183696,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 310.9706902292902,
+          "lift": 289.55185468835157
+        },
+        "contact_penetration_mm": {
+          "self": 1.600794379950997
+        },
+        "target_error_mm": 1.9312420830975485,
+        "target_error_deg": 1.4251078054479045,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10335111610382988,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22170654795795397,
+        "tracking_deg": 0.016452389195161964,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 309.17312780038645,
+          "lift": 286.99784917200515
+        },
+        "contact_penetration_mm": {
+          "self": 1.0896900346102043
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 88,
+      "placement_m_rad": [
+        -0.04665212704586644,
+        0.06688619906642876,
+        3.0328596364524296
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 606.6038126504715,
+          "lift": 595.6837543947719
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.085352422782526,
+        "target_error_deg": 1.658776186499736,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 605.6525057342161,
+          "lift": 594.6379493945097
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 89,
+      "placement_m_rad": [
+        0.054833597036094306,
+        -0.10764423268222448,
+        -1.7149772411748725
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 542.7666621871383,
+          "lift": 530.2750186323964
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9524284472400982,
+        "target_error_deg": 0.5717512941819771,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 541.4437763480246,
+          "lift": 529.0889932545161
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 90,
+      "placement_m_rad": [
+        0.06664233228508623,
+        0.009499044725032768,
+        -0.8582229230287046
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10326971202620311,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20462122719998227,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 356.9900824176961,
+          "lift": 338.311298201806
+        },
+        "contact_penetration_mm": {
+          "self": 5.6202293657703875
+        },
+        "target_error_mm": 1.0603688077866449,
+        "target_error_deg": 0.7856855038419935,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10325171603376168,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20409502447213898,
+        "tracking_deg": 0.018901740442232886,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 358.93225199514586,
+          "lift": 340.0168992348141
+        },
+        "contact_penetration_mm": {
+          "self": 5.620687242155605
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 91,
+      "placement_m_rad": [
+        0.09734865193254838,
+        -0.08015030911584953,
+        1.2493969980774189
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10424322613680989,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08666799962539334,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 310.0194447178611,
+          "lift": 288.5422073488734
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.582414992027813,
+        "target_error_deg": 2.0443931031398885,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.103473241158472,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08538577806717046,
+        "tracking_deg": 0.01891865216236579,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 305.75730793738137,
+          "lift": 283.31376892228826
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 92,
+      "placement_m_rad": [
+        -0.11561401377877555,
+        0.10874371694755569,
+        -1.8484999427519009
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 597.6087459772012,
+          "lift": 585.7393027490166
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.209744757732084,
+        "target_error_deg": 1.1974774690055652,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 595.1113635331644,
+          "lift": 583.8944342645083
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 93,
+      "placement_m_rad": [
+        -0.11851147180269725,
+        0.015780125594518357,
+        2.751342415103749
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 650.1603333951059,
+          "lift": 639.621407585426
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 15.99187000081376,
+        "target_error_deg": 13.673410224627725,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 667.9720480900048,
+          "lift": 658.001824785661
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 94,
+      "placement_m_rad": [
+        -0.10241292749899499,
+        -0.027442527875964934,
+        -0.06066529748118743
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1034246902300048,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18590336529914636,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 430.2806981466442,
+          "lift": 413.81486474539264
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.110625160971656,
+        "target_error_deg": 1.148001401490057,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10362826057077137,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18628349986385087,
+        "tracking_deg": 0.029983486487744456,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 428.36662009967836,
+          "lift": 412.6461121791083
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 95,
+      "placement_m_rad": [
+        -0.015273103447398753,
+        -0.052874048731170534,
+        0.8126439516648243
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1046174899219818,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13376660277536023,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 361.432553759022,
+          "lift": 343.3159640976048
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.498081497902008,
+        "target_error_deg": 1.6648332347574764,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10377959327851347,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13382504874057335,
+        "tracking_deg": 0.024673044298822503,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 362.37350108385994,
+          "lift": 343.65113915964275
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 96,
+      "placement_m_rad": [
+        -0.09780780492533897,
+        0.07881990678456466,
+        -2.9236992891178932
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 657.721309219634,
+          "lift": 647.5674030722089
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.509956869112945,
+        "target_error_deg": 0.9738220677299044,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 656.5380783784207,
+          "lift": 646.3912635818667
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 97,
+      "placement_m_rad": [
+        0.06988555826290513,
+        -0.029881740677577456,
+        1.1951708519306283
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10584968741777026,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08737969146202426,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 314.9748617457068,
+          "lift": 293.77396582274025
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.579980880543971,
+        "target_error_deg": 0.36185363544826854,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1034633940223112,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08694372894171604,
+        "tracking_deg": 0.018935433292083394,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 315.4649033137897,
+          "lift": 293.76419449972263
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 98,
+      "placement_m_rad": [
+        -0.04003043776947038,
+        0.0036508860032467283,
+        -0.9028418443275035
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 451.4163392422979,
+          "lift": 437.51609606964985
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.158993105525707,
+        "target_error_deg": 1.9413153802599237,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u5fc5\u7ecf\u7ec8\u70b9\u7684\u8155\u90e8\u8ddd\u79bb\u8d85\u51fa\u8fde\u6746\u957f\u5ea6\u4e0a\u754c",
+        "ik_stage": "grasp",
+        "ik_failure": "reach_bound",
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 449.81112973748816,
+          "lift": 434.8668661784257
+        },
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 99,
+      "placement_m_rad": [
+        0.10613101296415117,
+        -0.07131090860119238,
+        1.7316285807308107
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10257654565251598,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20622990015258935,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 351.4899985863152,
+          "lift": 332.93803669013795
+        },
+        "contact_penetration_mm": {
+          "self": 5.07467856580563
+        },
+        "target_error_mm": 2.079252773404603,
+        "target_error_deg": 0.7519925153511805,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1033137908516252,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20607441352836106,
+        "tracking_deg": 0.018751431356590815,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 353.163731465838,
+          "lift": 333.9213073170633
+        },
+        "contact_penetration_mm": {
+          "self": 4.929546698011027
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 100,
+      "placement_m_rad": [
+        -0.09254825934122259,
+        0.004026682244426649,
+        0.9568825185768981
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10469960200621312,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19415333272373342,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 440.1559972758206,
+          "lift": 425.07645729120424
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.908534368802731,
+        "target_error_deg": 1.2029567227378004,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10318337655834908,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20932479032989704,
+        "tracking_deg": 0.03131031936231217,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 446.00000000000006,
+          "grasp": 440.8405417676824,
+          "lift": 425.5844318226421
+        },
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    }
+  ]
+}

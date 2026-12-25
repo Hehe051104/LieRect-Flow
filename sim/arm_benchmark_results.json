@@ -1,0 +1,3007 @@
+{
+  "seed": 8104,
+  "records": [
+    {
+      "trial": 1,
+      "placement_m_rad": [
+        -0.1103043146070876,
+        0.10592325450708592,
+        1.6833206631191207
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8821566907819961,
+        "target_error_deg": 1.7519529893764325,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 2,
+      "placement_m_rad": [
+        -0.085129719954193,
+        -0.016278931707224997,
+        1.6385563401477015
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.8671161292826333,
+        "target_error_deg": 2.732267764551394,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 3,
+      "placement_m_rad": [
+        0.027691657207458475,
+        0.035638856426277454,
+        -0.1941144989122412
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1029821402596143,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09101528949182534,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.640832762188458,
+        "target_error_deg": 0.6896052885911131,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10359863151743151,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09131442764059138,
+        "tracking_deg": 0.02001730499388422,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 4,
+      "placement_m_rad": [
+        -0.08503658144050974,
+        -0.11593045548882093,
+        0.2867798675712483
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10338200086938014,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19885914148402056,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.3836213268707175,
+        "target_error_deg": 0.9165291274680025,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10345800999749145,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19904418086716907,
+        "tracking_deg": 0.031114532515974177,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 5,
+      "placement_m_rad": [
+        -0.06791446342513116,
+        -0.05731434335161273,
+        -0.18567636511251484
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10305977744431472,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1728274720245815,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.533545113698986,
+        "target_error_deg": 1.48129994367394,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1036869871969503,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1731011909359969,
+        "tracking_deg": 0.028229466776784395,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 6,
+      "placement_m_rad": [
+        -0.03534031320765341,
+        -0.11182950751410752,
+        -0.35446607854329626
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "approach",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.636865714906413,
+        "target_error_deg": 1.0627250564511412,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "approach",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 7,
+      "placement_m_rad": [
+        -0.033919758097110245,
+        0.06710090867902202,
+        -1.3048549451959122
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.2797882125807956,
+        "target_error_deg": 0.27494449586247866,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 8,
+      "placement_m_rad": [
+        0.09767822188699476,
+        0.09851726608055669,
+        0.07819263595901482
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1354986694268479,
+        "target_error_deg": 0.5856842101129505,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 9,
+      "placement_m_rad": [
+        -0.0717945049994288,
+        0.026410769593991995,
+        2.781295042323892
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 22.225812092080105,
+        "target_error_deg": 17.985425884455186,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 10,
+      "placement_m_rad": [
+        -0.00032527374114779684,
+        0.004975696631352958,
+        1.2215024210472851
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.103527184795639,
+        "bilateral_hold": true,
+        "tracking_mm": 0.23298457357943286,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0442963306805901,
+        "target_error_deg": 0.7939441853665878,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10344765306025547,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2334686779056936,
+        "tracking_deg": 0.022294293001809972,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 11,
+      "placement_m_rad": [
+        0.04131645445333951,
+        0.058639419352297384,
+        -2.2975917116970064
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1206794119240455,
+        "target_error_deg": 2.1971415552290496,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 12,
+      "placement_m_rad": [
+        0.029472867588172913,
+        -0.10559919872553633,
+        2.480313337365562
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 9.292090245341203,
+        "target_error_deg": 9.087160374446185,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 13,
+      "placement_m_rad": [
+        -0.03961937841546867,
+        0.06195311573724463,
+        -2.4650199628029874
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9670955514694897,
+        "target_error_deg": 1.2182796818067518,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 14,
+      "placement_m_rad": [
+        -0.09352244062833445,
+        -0.08352709016497284,
+        -0.6145076375805245
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.7469886734905002,
+        "target_error_deg": 0.4178363791576065,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 15,
+      "placement_m_rad": [
+        -0.03487050340555303,
+        0.02780476666303791,
+        1.8699751114050365
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 28.447243356471127,
+        "target_error_deg": 25.959315147975634,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 16,
+      "placement_m_rad": [
+        0.09276824218590612,
+        0.013805904092540539,
+        1.1200206989429642
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10446634832127705,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06764902176054396,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3571437321094528,
+        "target_error_deg": 1.2215465339368348,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10334241843258715,
+        "bilateral_hold": true,
+        "tracking_mm": 0.0675315787172591,
+        "tracking_deg": 0.016286321618079237,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 17,
+      "placement_m_rad": [
+        -0.002131659725848431,
+        -0.03527312886622418,
+        -2.3533154297832293
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1766820917558862,
+        "target_error_deg": 1.1545191323935617,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 18,
+      "placement_m_rad": [
+        0.11675844059218579,
+        -0.10835305916980059,
+        -1.1946192228723531
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.975850666797809,
+        "target_error_deg": 0.42115365983433667,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 19,
+      "placement_m_rad": [
+        -0.09630887540302302,
+        0.1089700749025263,
+        -2.363702882511242
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.0279518963756678,
+        "target_error_deg": 2.01888209407263,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 20,
+      "placement_m_rad": [
+        -0.05184836113960435,
+        -0.05205580681558199,
+        2.487146442706856
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 9.642616521430979,
+        "target_error_deg": 9.320512111980628,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 21,
+      "placement_m_rad": [
+        0.07165412925661957,
+        0.11209105094556396,
+        0.28951548634771207
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10404051329708609,
+        "bilateral_hold": true,
+        "tracking_mm": 0.061374464402969287,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 6.999229727081155
+        },
+        "target_error_mm": 1.8519996068624236,
+        "target_error_deg": 2.3570282429009537,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10313028580819976,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06135117255485535,
+        "tracking_deg": 0.016175513810149804,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 6.38511174855208
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 22,
+      "placement_m_rad": [
+        0.07903730828657093,
+        -0.07971150707139601,
+        1.1848506837488806
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10453372027933919,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09251901457374245,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.9927855402155683,
+        "target_error_deg": 2.5947141153452487,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10357737997979302,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09309127096912172,
+        "tracking_deg": 0.01993862444027913,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 23,
+      "placement_m_rad": [
+        0.005222395096468074,
+        -0.04855322280253113,
+        2.373303847092343
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.7602431838108963,
+        "target_error_deg": 2.794501950468979,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 24,
+      "placement_m_rad": [
+        -0.08197272556404073,
+        -0.03591904141609975,
+        -1.2910322572052442
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9984944773895649,
+        "target_error_deg": 1.2617656610987233,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 25,
+      "placement_m_rad": [
+        -0.03326905616932166,
+        -0.08828581884146142,
+        -1.0580007588063642
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9230705838245119,
+        "target_error_deg": 0.6340675400184486,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 26,
+      "placement_m_rad": [
+        0.07669416691815026,
+        -0.11435478197824663,
+        -1.8271490999190911
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.398463124915405,
+        "target_error_deg": 1.32004722808057,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 27,
+      "placement_m_rad": [
+        -0.06515297161871286,
+        0.06827614774840515,
+        -2.9586084217399353
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.358806938461739,
+        "target_error_deg": 0.9868144489360003,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 28,
+      "placement_m_rad": [
+        -0.1000940570009494,
+        -0.08646831867407426,
+        -1.953410347649284
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8508718371515308,
+        "target_error_deg": 0.8377339585690647,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 29,
+      "placement_m_rad": [
+        0.08028541879482085,
+        -0.10090275138407687,
+        1.7438675243564417
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10358161124211046,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20872666064885798,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 2.7664056616232973
+        },
+        "target_error_mm": 0.9464718644124422,
+        "target_error_deg": 0.4414794459951462,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10332960583717807,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20906688112901328,
+        "tracking_deg": 0.02118091189771898,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 2.5516269080096374
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 30,
+      "placement_m_rad": [
+        0.01154340324237349,
+        0.09275749806186506,
+        -2.611009810906155
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 4.402381357321737,
+        "target_error_deg": 2.954203613461079,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 31,
+      "placement_m_rad": [
+        -0.11511843955614909,
+        0.016307877472708315,
+        1.0994899273301009
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.0600181980896353,
+        "target_error_deg": 1.0738587517024567,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 32,
+      "placement_m_rad": [
+        -0.11284369026634897,
+        0.08496715088677931,
+        0.02538335192427965
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10459447657596072,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1759442237997562,
+        "tracking_deg": 0.016333468997021622,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.6989353523874424,
+        "target_error_deg": 2.040479431312243,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10376628488793554,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17573311031797872,
+        "tracking_deg": 0.028812223784942016,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 33,
+      "placement_m_rad": [
+        -0.055031322774475394,
+        0.05794628164093596,
+        0.6326670128913059
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10435566466300485,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13972034516909265,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.2562523756093884,
+        "target_error_deg": 1.568180904509388,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10375602277648417,
+        "bilateral_hold": true,
+        "tracking_mm": 0.14017745763395936,
+        "tracking_deg": 0.025199650352447492,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 34,
+      "placement_m_rad": [
+        0.06398815154782814,
+        -0.04200373524821639,
+        0.500221926160326
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10463596671087708,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08498721343966006,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.506143544254119
+        },
+        "target_error_mm": 0.6296773672270719,
+        "target_error_deg": 2.3819038337200906,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10351225400695777,
+        "bilateral_hold": true,
+        "tracking_mm": 0.0845832607853165,
+        "tracking_deg": 0.019535770542381984,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.769231929002
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 35,
+      "placement_m_rad": [
+        -0.0018516669369882804,
+        0.027010780072351054,
+        1.4807752007759198
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10305151337491669,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20823799225992726,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.465891231095263
+        },
+        "target_error_mm": 2.439151122311509,
+        "target_error_deg": 1.848579529787054,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10327834874967462,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2085578559252493,
+        "tracking_deg": 0.02304983347945144,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 4.681158485051032
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 36,
+      "placement_m_rad": [
+        -0.07466950469630905,
+        0.11360724314341986,
+        0.8996926312600921
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10415707299521473,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1593380588680731,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.3534743990980194,
+        "target_error_deg": 1.8363600567728973,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10354130053124641,
+        "bilateral_hold": true,
+        "tracking_mm": 0.16036010002219594,
+        "tracking_deg": 0.026579076406242977,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 37,
+      "placement_m_rad": [
+        0.09361374178176524,
+        0.051510197998508256,
+        -2.4643289985695023
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1730480424575878,
+        "target_error_deg": 1.4869979205512118,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 38,
+      "placement_m_rad": [
+        -0.03949499403659856,
+        -0.07213051931182339,
+        2.880669424696018
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 29.920860591428614,
+        "target_error_deg": 26.593336583813105,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 39,
+      "placement_m_rad": [
+        -0.03223108568322741,
+        -0.004252499393925899,
+        0.025205499403731402
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1037211677510151,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13159580095487106,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8786530907792776,
+        "target_error_deg": 0.7428969126578565,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10374931074720421,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1317296659452791,
+        "tracking_deg": 0.024611025866369977,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 40,
+      "placement_m_rad": [
+        0.019757768930244557,
+        0.001484297484291866,
+        0.42747770925696793
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10422546219932019,
+        "bilateral_hold": true,
+        "tracking_mm": 0.0987350255804235,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.8630696898227384,
+        "target_error_deg": 1.3951527784948772,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1036292188690168,
+        "bilateral_hold": true,
+        "tracking_mm": 0.09854804804349614,
+        "tracking_deg": 0.021193456999192683,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 41,
+      "placement_m_rad": [
+        -0.034773686389619474,
+        -0.009515452558850751,
+        0.893258524226888
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1048493440213418,
+        "bilateral_hold": true,
+        "tracking_mm": 0.140224443648152,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7520554257984458,
+        "target_error_deg": 0.5275905731878927,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10375008468296068,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1392170502009425,
+        "tracking_deg": 0.02494608576029253,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 42,
+      "placement_m_rad": [
+        -0.02732310256474818,
+        0.09267533393496946,
+        0.6226619497084451
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10519002963939442,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1195317575693365,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.811536708480033,
+        "target_error_deg": 2.1248375207645207,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1037328253548234,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12008866416311985,
+        "tracking_deg": 0.023097958772667748,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 43,
+      "placement_m_rad": [
+        -0.07026231536735802,
+        0.04872909768352657,
+        1.3503846098732257
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.209255115888878,
+        "target_error_deg": 1.2488213337165315,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 44,
+      "placement_m_rad": [
+        0.013897411452992559,
+        0.023974502015031124,
+        -0.739888370808508
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10386025621974895,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22148287951517573,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.686776078445092,
+        "target_error_deg": 0.8440954093020744,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10335045050657682,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22014218021398277,
+        "tracking_deg": 0.02123810476740428,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 45,
+      "placement_m_rad": [
+        -0.0755227553698633,
+        -0.09422254005705592,
+        0.7061908398001173
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10449869504003907,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18539837594523526,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.184239240522435,
+        "target_error_deg": 3.4311642433935137,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10371735410018891,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1850600683267601,
+        "tracking_deg": 0.029650714276942783,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 46,
+      "placement_m_rad": [
+        -0.013191637250680607,
+        0.09278536661711437,
+        1.1525814717441403
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10444658937471588,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22011030816065189,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.171304342001617,
+        "target_error_deg": 0.8722047264814349,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10336984302173619,
+        "bilateral_hold": true,
+        "tracking_mm": 0.219476541777689,
+        "tracking_deg": 0.022433738406355198,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 47,
+      "placement_m_rad": [
+        0.09865678637051958,
+        -0.11691686558632378,
+        2.9030749187272518
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 7.298095220074293,
+        "target_error_deg": 5.169668896959755,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 48,
+      "placement_m_rad": [
+        -0.02364999622241687,
+        -0.03952821705668298,
+        -2.9582937028348764
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1894907859999386,
+        "target_error_deg": 2.2385826794324526,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 49,
+      "placement_m_rad": [
+        0.0002894827354552598,
+        -0.05240448590183561,
+        3.0457295242039955
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1015753893648905,
+        "target_error_deg": 1.5857989160745571,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 50,
+      "placement_m_rad": [
+        -0.007654647842957413,
+        -0.007638799483253897,
+        -1.3939749003248147
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8748909638985487,
+        "target_error_deg": 0.7743718885082131,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 51,
+      "placement_m_rad": [
+        -0.08262633425269102,
+        -0.017690405026923775,
+        -1.1429889484364864
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1631017841708835,
+        "target_error_deg": 2.0366330516640043,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 52,
+      "placement_m_rad": [
+        -0.10976445821802477,
+        0.042893463210023075,
+        1.4968301421687604
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.5582402223240157,
+        "target_error_deg": 0.27437783920538383,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 53,
+      "placement_m_rad": [
+        -0.02851371776371804,
+        -0.012212248381719637,
+        -0.17180510121515757
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10359685087633824,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13396567630789527,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8151991478223224,
+        "target_error_deg": 1.6155603694934406,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10373188261351002,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13373611905065969,
+        "tracking_deg": 0.024561005433889355,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 54,
+      "placement_m_rad": [
+        0.09706489813992561,
+        0.0921279298316329,
+        0.5453231954220787
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1040166347302092,
+        "bilateral_hold": true,
+        "tracking_mm": 0.05240901720331227,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 4.447903893999349
+        },
+        "target_error_mm": 1.668082796347079,
+        "target_error_deg": 1.0419791757664694,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10301008357194558,
+        "bilateral_hold": true,
+        "tracking_mm": 0.052287867233215275,
+        "tracking_deg": 0.014416728340978088,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 4.918501655345065
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 55,
+      "placement_m_rad": [
+        0.0046289593185268735,
+        0.02617014299091569,
+        -2.5132067341805078
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.314558206505909,
+        "target_error_deg": 0.6281003258513347,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 56,
+      "placement_m_rad": [
+        -0.01592364316968807,
+        0.06536994648118907,
+        -1.8652903053173924
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8159376921488011,
+        "target_error_deg": 0.8372107368504245,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 57,
+      "placement_m_rad": [
+        0.060282884260007386,
+        0.10287041387025134,
+        2.7476623688444626
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9897596202539729,
+        "target_error_deg": 0.7970876813555148,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 58,
+      "placement_m_rad": [
+        -0.06872297389702803,
+        0.01947601257280257,
+        0.2617727288432934
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1027462405052756,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1498831741604884,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2352304760933601,
+        "target_error_deg": 0.5399613406464836,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10379239556554988,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15071720749452133,
+        "tracking_deg": 0.026540509094992584,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 59,
+      "placement_m_rad": [
+        0.06423416572146387,
+        -0.0938934863706549,
+        -1.7550464207405392
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.6103117412551726,
+        "target_error_deg": 1.082293661944537,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 60,
+      "placement_m_rad": [
+        -0.013298404081608192,
+        -0.005009675447419509,
+        2.483639386804591
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 24.82385398465083,
+        "target_error_deg": 21.908517249827238,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 61,
+      "placement_m_rad": [
+        -0.08663703197974904,
+        0.03933692610721684,
+        -0.8250570369592145
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.029321603703011,
+        "target_error_deg": 0.32877937784853695,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 62,
+      "placement_m_rad": [
+        0.0751785884619961,
+        -0.11890490601005493,
+        2.4383877289504605
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 11.129950053073859,
+        "target_error_deg": 10.21301152717148,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 63,
+      "placement_m_rad": [
+        -0.0895635442985166,
+        0.09357461447329807,
+        -2.508362726547178
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1945765817698892,
+        "target_error_deg": 1.5856207695381217,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 64,
+      "placement_m_rad": [
+        0.10832214660449746,
+        -0.010808626715451464,
+        -1.3010916754703417
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "min_lift_m": 7.899879334583026e-07,
+        "bilateral_hold": false,
+        "tracking_mm": 24.307653988075153,
+        "tracking_deg": 19.763194967986482,
+        "bilateral_at_close": false,
+        "contact_penetration_mm": {
+          "self": 5.6666611155794175
+        },
+        "target_error_mm": 1.5493460827635914,
+        "target_error_deg": 1.1047015748583051,
+        "stage": "tracking",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "min_lift_m": 8.15156503942982e-07,
+        "bilateral_hold": false,
+        "tracking_mm": 24.95812113806258,
+        "tracking_deg": 20.300293343173657,
+        "bilateral_at_close": false,
+        "contact_penetration_mm": {
+          "self": 5.667533341315253
+        },
+        "stage": "tracking",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 65,
+      "placement_m_rad": [
+        -0.03480222320881897,
+        0.021088243610679624,
+        -0.9581722045985033
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7926781563931493,
+        "target_error_deg": 0.6119619381972966,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 66,
+      "placement_m_rad": [
+        0.10791668555135164,
+        0.04692479808947031,
+        0.8101455597480602
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10281870668577603,
+        "bilateral_hold": true,
+        "tracking_mm": 0.05205984342297924,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.939001079930027
+        },
+        "target_error_mm": 1.8660121075119296,
+        "target_error_deg": 1.841611978080621,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10306488427066954,
+        "bilateral_hold": true,
+        "tracking_mm": 0.05262732171741068,
+        "tracking_deg": 0.014301944363948372,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.8893189862706736
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 67,
+      "placement_m_rad": [
+        -0.05981509256739123,
+        0.07655513387227664,
+        -1.9762880878746456
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2298927928155974,
+        "target_error_deg": 2.5516847258886695,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 68,
+      "placement_m_rad": [
+        0.06073005915478469,
+        0.05798221514451804,
+        2.2886782194329562
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 8.179894197517157,
+        "target_error_deg": 5.8140955322192065,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 69,
+      "placement_m_rad": [
+        -0.06606231195206659,
+        -0.09298821297710178,
+        0.8305466722865087
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10565489092949655,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18062500069924814,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.4049499426039045,
+        "target_error_deg": 0.7600181866819962,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10373885442267712,
+        "bilateral_hold": true,
+        "tracking_mm": 0.17949844294770653,
+        "tracking_deg": 0.029011379990909414,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 70,
+      "placement_m_rad": [
+        0.06526497068845902,
+        -0.0053550836995018,
+        2.8256990899441616
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 6.040716877445667,
+        "target_error_deg": 4.073457639820456,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 71,
+      "placement_m_rad": [
+        -0.07860100309620979,
+        -0.034858516256955324,
+        -2.4764379560550083
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.3693355750701213,
+        "target_error_deg": 1.4008309162731927,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 72,
+      "placement_m_rad": [
+        0.025723544446250912,
+        0.010840910561832617,
+        -2.847879631200612
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.4780493018524656,
+        "target_error_deg": 1.689719254032701,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 73,
+      "placement_m_rad": [
+        0.04191320757089301,
+        0.111270046748764,
+        -1.3857059653788881
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1016053013148217,
+        "bilateral_hold": true,
+        "tracking_mm": 4.016975544205212,
+        "tracking_deg": 3.3940387326516253,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.654490798907443
+        },
+        "target_error_mm": 1.0685187044976225,
+        "target_error_deg": 0.5521619055238798,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10252008327184475,
+        "bilateral_hold": true,
+        "tracking_mm": 4.0351278504576,
+        "tracking_deg": 3.409871421945241,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.654662208636005
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 74,
+      "placement_m_rad": [
+        -0.047861698129126704,
+        -0.05293440500640609,
+        -0.15981337646293525
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1031495639353601,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15744555384296988,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3989317229711629,
+        "target_error_deg": 1.0596016457913684,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1037174986699092,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15736117876863248,
+        "tracking_deg": 0.026745235019551304,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 75,
+      "placement_m_rad": [
+        0.06796758506959777,
+        0.09913539683932282,
+        -1.998984655330718
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2965806579890213,
+        "target_error_deg": 1.3469612028882134,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 76,
+      "placement_m_rad": [
+        -0.00556498892967415,
+        0.0749650682506243,
+        2.2364577957456113
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 6.676209283061206,
+        "target_error_deg": 6.494990792075297,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 77,
+      "placement_m_rad": [
+        -0.02356973558589326,
+        -0.07853781206229486,
+        -0.23439135320659954
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10369758484822544,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1523940479763097,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.423973911282641,
+        "target_error_deg": 1.2379526514386292,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1036910197739706,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1519793086815543,
+        "tracking_deg": 0.02602745242013845,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 78,
+      "placement_m_rad": [
+        -0.09584550711257206,
+        -0.029270093581040213,
+        2.783608339775573
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 25.49961071448722,
+        "target_error_deg": 22.5078249892924,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 79,
+      "placement_m_rad": [
+        -0.043170972328649304,
+        0.08215825693025952,
+        0.7066108441123715
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10489889902565096,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13173158415324107,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.5742205897972967,
+        "target_error_deg": 2.2409243892964614,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10372192060078401,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13234832565815124,
+        "tracking_deg": 0.024249612051553703,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 80,
+      "placement_m_rad": [
+        0.03450225853769798,
+        0.07070063469960902,
+        2.131874760576131
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1254649548301137,
+        "target_error_deg": 3.7423570824761985,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 81,
+      "placement_m_rad": [
+        0.06614188531071435,
+        -0.07465204646057609,
+        1.7818197272981582
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10436279158054843,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20444829385857066,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.8831419387755695
+        },
+        "target_error_mm": 2.206274362742492,
+        "target_error_deg": 1.1668421660756991,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10325056471676627,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2046159674812777,
+        "tracking_deg": 0.021460106749156178,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.64743895945958
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 82,
+      "placement_m_rad": [
+        0.07708372534535357,
+        0.08643483312277894,
+        0.6666188707906264
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10424148589567331,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06221456304385351,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 0.8913436058840436
+        },
+        "target_error_mm": 3.2794449756998274,
+        "target_error_deg": 2.6059714550921966,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10337511053056306,
+        "bilateral_hold": true,
+        "tracking_mm": 0.06258214976250158,
+        "tracking_deg": 0.015948725589698443,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 83,
+      "placement_m_rad": [
+        -0.019754645673348656,
+        0.003466395912819553,
+        0.4418032143100423
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10508273791439932,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12242312272687739,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.89911679729525,
+        "target_error_deg": 1.725662476808882,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10373663950817691,
+        "bilateral_hold": true,
+        "tracking_mm": 0.12160703911295803,
+        "tracking_deg": 0.02367320446673265,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 84,
+      "placement_m_rad": [
+        -0.044634242696439105,
+        0.012213206999980492,
+        -0.7681391256798595
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10358182076032535,
+        "bilateral_hold": true,
+        "tracking_mm": 0.15490425187882986,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.30355705551530027,
+        "target_error_deg": 0.7349486238274132,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10347014601084029,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1547502027463379,
+        "tracking_deg": 0.025795393745774196,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 85,
+      "placement_m_rad": [
+        0.08172872328163014,
+        0.053978976977863496,
+        -2.3548684459236706
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.974599000277039,
+        "target_error_deg": 1.7792466808842216,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 86,
+      "placement_m_rad": [
+        0.11990041531968151,
+        0.08894326195169386,
+        0.29217105300902046
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0401717079177508,
+        "target_error_deg": 1.016374287442242,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 87,
+      "placement_m_rad": [
+        0.09131913875880693,
+        0.011369035894410684,
+        1.3206963058023486
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10337860371947658,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22029781979180532,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.600794379950976
+        },
+        "target_error_mm": 1.9312420830975485,
+        "target_error_deg": 1.4251078054479045,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10335019407853299,
+        "bilateral_hold": true,
+        "tracking_mm": 0.22170654795798314,
+        "tracking_deg": 0.01645238923946735,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 1.089690034610232
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 88,
+      "placement_m_rad": [
+        -0.04665212704586644,
+        0.06688619906642876,
+        3.0328596364524296
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.085352422782526,
+        "target_error_deg": 1.658776186499736,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 89,
+      "placement_m_rad": [
+        0.054833597036094306,
+        -0.10764423268222448,
+        -1.7149772411748725
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9524284472400982,
+        "target_error_deg": 0.5717512941819771,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 90,
+      "placement_m_rad": [
+        0.06664233228508623,
+        0.009499044725032768,
+        -0.8582229230287046
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10329259217408762,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20462122720000436,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.620229365770321
+        },
+        "target_error_mm": 1.0603688077866449,
+        "target_error_deg": 0.7856855038419935,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1032524076311633,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20409502447211253,
+        "tracking_deg": 0.018901740442232886,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.620687242155557
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 91,
+      "placement_m_rad": [
+        0.09734865193254838,
+        -0.08015030911584953,
+        1.2493969980774189
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10433377238053457,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08666799962531709,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.582414992027813,
+        "target_error_deg": 2.0443931031398885,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10348805758784782,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08538577806708748,
+        "tracking_deg": 0.01891865216236579,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 92,
+      "placement_m_rad": [
+        -0.11561401377877555,
+        0.10874371694755569,
+        -1.8484999427519009
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.209744757732084,
+        "target_error_deg": 1.1974774690055652,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 93,
+      "placement_m_rad": [
+        -0.11851147180269725,
+        0.015780125594518357,
+        2.751342415103749
+      ],
+      "handle_observed": false,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 15.99187000081376,
+        "target_error_deg": 13.673410224627725,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 94,
+      "placement_m_rad": [
+        -0.10241292749899499,
+        -0.027442527875964934,
+        -0.06066529748118743
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10342496360924402,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18590336529904558,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.110625160971656,
+        "target_error_deg": 1.148001401490057,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.1036293414867758,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18628349986375664,
+        "tracking_deg": 0.029983486487744456,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 95,
+      "placement_m_rad": [
+        -0.015273103447398753,
+        -0.052874048731170534,
+        0.8126439516648243
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10460837248617741,
+        "bilateral_hold": true,
+        "tracking_mm": 0.1337666027755069,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.498081497902008,
+        "target_error_deg": 1.6648332347574764,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10376281963902398,
+        "bilateral_hold": true,
+        "tracking_mm": 0.13382504874059814,
+        "tracking_deg": 0.024673044298822503,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 96,
+      "placement_m_rad": [
+        -0.09780780492533897,
+        0.07881990678456466,
+        -2.9236992891178932
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.509956869112945,
+        "target_error_deg": 0.9738220677299044,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 97,
+      "placement_m_rad": [
+        0.06988555826290513,
+        -0.029881740677577456,
+        1.1951708519306283
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10585295892528318,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08737969146206077,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.579980880543971,
+        "target_error_deg": 0.36185363544826854,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10346262144174098,
+        "bilateral_hold": true,
+        "tracking_mm": 0.08694372894172114,
+        "tracking_deg": 0.018935433215092345,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 98,
+      "placement_m_rad": [
+        -0.04003043776947038,
+        0.0036508860032467283,
+        -0.9028418443275035
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.158993105525707,
+        "target_error_deg": 1.9413153802599237,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "descend",
+        "contact_penetration_mm": {},
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 99,
+      "placement_m_rad": [
+        0.10613101296415117,
+        -0.07131090860119238,
+        1.7316285807308107
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.1025952252151365,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20622990015258935,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 5.074678565805648
+        },
+        "target_error_mm": 2.079252773404603,
+        "target_error_deg": 0.7519925153511805,
+        "stage": "success",
+        "success_without_recorded_collision": false
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10331917192106774,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2060744135283625,
+        "tracking_deg": 0.01875143127884428,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {
+          "self": 4.929546698011027
+        },
+        "stage": "success",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 100,
+      "placement_m_rad": [
+        -0.09254825934122259,
+        0.004026682244426649,
+        0.9568825185768981
+      ],
+      "handle_observed": true,
+      "tuned": {
+        "success": true,
+        "min_lift_m": 0.10471241552140303,
+        "bilateral_hold": true,
+        "tracking_mm": 0.19415333272365784,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.908534368802731,
+        "target_error_deg": 1.2029567227378004,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      },
+      "expert": {
+        "success": true,
+        "min_lift_m": 0.10318112887276795,
+        "bilateral_hold": true,
+        "tracking_mm": 0.20932479032980636,
+        "tracking_deg": 0.03131031938559297,
+        "bilateral_at_close": true,
+        "contact_penetration_mm": {},
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    }
+  ]
+}

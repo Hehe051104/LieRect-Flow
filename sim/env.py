@@ -169,15 +169,28 @@ def main():
     parser.add_argument("--y-mm", type=float, default=0, help="杯子沿世界 Y 的摆放偏移（毫米）")
     parser.add_argument("--offset-y-mm", type=float, default=0, help="抓取目标沿世界 Y 的偏移（毫米）")
     parser.add_argument("--headless", action="store_true", help="运行批量检查用的无头模式")
-    parser.add_argument("--arm", action="store_true", help="使用带六个旋转关节的机械臂")
-    parser.add_argument("--policy", choices=("expert", "prior", "phase1", "tuned"),
-                        help="选择专家、深度先验、原模型或深度微调模型")
+    arm_choice = parser.add_mutually_exclusive_group()
+    arm_choice.add_argument("--arm", action="store_true", help="使用自建六轴机械臂")
+    arm_choice.add_argument("--ur5e", action="store_true", help="使用 Menagerie 的 UR5e 工业臂")
+    parser.add_argument("--base-m", nargs=3, type=float, metavar=("X", "Y", "Z"),
+                        help="UR5e 底座世界位置，单位米，Z 为台面上方高度")
+    parser.add_argument("--policy", choices=("expert", "prior", "phase1", "tuned", "tuned-one", "reflow"),
+                        help="选择专家、深度先验、速度场五步、原模型一步或 Reflow 一步")
     parser.add_argument("--show-points", action="store_true", help="叠加抓取开始时的 512 个深度点")
     args = parser.parse_args()
-    # 悬浮夹爪保留专家演示入口，机械臂默认实际执行微调策略。
+    if args.base_m is not None and (
+        not args.ur5e or not np.isfinite(args.base_m).all() or args.base_m[2] <= 0
+    ):
+        parser.error("--base-m 需要 --ur5e、有限坐标和正安装高度")
+    # UR5e 默认展示专家流程。传入 --policy tuned 时执行实际点云策略。
     args.policy = args.policy or ("tuned" if args.arm else "expert")
     controller = None
-    if args.arm:
+    if args.ur5e:
+        from sim.ur5e import UR5eController, ur5e_model
+
+        env = MugGraspEnv(model=ur5e_model(args.base_m))
+        controller = UR5eController(env)
+    elif args.arm:
         from sim.arm_control import ArmController, arm_model
 
         env = MugGraspEnv(model=arm_model())
@@ -187,13 +200,18 @@ def main():
     placement = (args.x_mm / 1000, args.y_mm / 1000, np.deg2rad(args.yaw_deg))
     executor = controller if controller is not None else env
     model = None
-    if args.policy in ("phase1", "tuned"):
+    if args.policy in ("phase1", "tuned", "tuned-one", "reflow"):
         import torch
         from sim.depth_policy import BASE, WEIGHTS, load_model
 
         # 演示和盲测读取相同权重，网络仅负责积分目标位姿。
         device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-        model = load_model(BASE if args.policy == "phase1" else WEIGHTS, device)
+        weights = BASE if args.policy == "phase1" else WEIGHTS
+        if args.policy == "reflow":
+            from reflow import REFLOW_WEIGHTS
+
+            weights = REFLOW_WEIGHTS
+        model = load_model(weights, device)
 
     def run_trial(window=None):
         # 每次回放从相同的桌面摆放开始，仅按参数移动抓取目标。
@@ -209,7 +227,9 @@ def main():
         elif model is None:
             rotation, position = observation[1:3]
         else:
-            rotation, position = predict(model, observation)
+            # 一步模式沿 t=0 的速度做一次指数映射更新。
+            steps = 1 if args.policy in ("tuned-one", "reflow") else 5
+            rotation, position = predict(model, observation, num_steps=steps)
         if window is not None and args.show_points:
             # 青色点固定在抓取开始时的观测坐标，可对照杯子抬起后的位置。
             with window.lock():
@@ -248,8 +268,15 @@ def main():
         with viewer.launch_passive(env.model, env.data, key_callback=handle_key) as window:
             # 把初始自由相机对准抓取区域，人仍可以拖动和缩放。
             with window.lock():
-                window.cam.lookat[:] = (0.19, 0.03, 0.15) if args.arm else (0.03, 0, 0.10)
-                window.cam.distance = 0.82 if args.arm else 0.42
+                if args.ur5e:
+                    window.cam.lookat[:] = (0.20, 0.08, 0.28)
+                    window.cam.distance = 1.24
+                elif args.arm:
+                    window.cam.lookat[:] = (0.19, 0.03, 0.15)
+                    window.cam.distance = 0.82
+                else:
+                    window.cam.lookat[:] = (0.03, 0, 0.10)
+                    window.cam.distance = 0.42
                 window.cam.azimuth = 130
                 window.cam.elevation = -28
             print("MuJoCo 演示已打开。抓取完成后按 R 重放，关闭窗口退出。", flush=True)

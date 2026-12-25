@@ -151,12 +151,12 @@ def fit(steps):
             print(f"{step}/{steps}  loss {loss.item():.5f}  val {mm:.2f} mm / {deg:.2f} deg", flush=True)
 
 
-def predict(model, observation):
+def predict(model, observation, num_steps=5):
     points, rotation, position, _ = observation
     device = next(model.parameters()).device
     # 盲测积分只接触点云和由该点云算出的起点。
     tensors = [torch.from_numpy(array).unsqueeze(0).to(device) for array in (points, rotation, position)]
-    R, p = integrate_pose(model, *tensors, num_steps=5)
+    R, p = integrate_pose(model, *tensors, num_steps=num_steps)
     return R[0].cpu().numpy(), p[0].cpu().numpy()
 
 
