@@ -1,0 +1,22 @@
+{
+  "manifold_local": {
+    "parameters": 539783,
+    "selected": 1800,
+    "budget": 1800
+  },
+  "nlerp_local": {
+    "parameters": 539783,
+    "selected": 1800,
+    "budget": 1800
+  },
+  "manifold_world": {
+    "parameters": 543111,
+    "selected": 1800,
+    "budget": 1800
+  },
+  "direct_pose": {
+    "parameters": 523914,
+    "selected": 1800,
+    "budget": 1800
+  }
+}

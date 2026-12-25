@@ -1,0 +1,280 @@
+{
+  "metrics": {
+    "manifold_local": {
+      "table": {
+        "mm": 4.566135883331299,
+        "deg": 3.880082607269287,
+        "hits": 84,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 4.566134929656982,
+        "deg": 3.8800840377807617,
+        "hits": 84,
+        "n": 100
+      },
+      "visible": {
+        "mm": 1.9394283294677734,
+        "deg": 1.5426034927368164,
+        "hits": 79,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 15.072967529296875,
+        "deg": 13.230000495910645,
+        "hits": 5,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 88,
+        "clean": 88
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 74,
+        "clean": 74
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 14,
+        "clean": 14
+      }
+    },
+    "nlerp_local": {
+      "table": {
+        "mm": 4.567241191864014,
+        "deg": 3.8608334064483643,
+        "hits": 85,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 4.567238807678223,
+        "deg": 3.8608343601226807,
+        "hits": 85,
+        "n": 100
+      },
+      "visible": {
+        "mm": 1.958308458328247,
+        "deg": 1.5327564477920532,
+        "hits": 79,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 15.002969741821289,
+        "deg": 13.173141479492188,
+        "hits": 6,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 87,
+        "clean": 87
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 74,
+        "clean": 74
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 13,
+        "clean": 13
+      }
+    },
+    "manifold_world": {
+      "table": {
+        "mm": 5.886335849761963,
+        "deg": 4.088463306427002,
+        "hits": 77,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 106.84146118164062,
+        "deg": 56.97632598876953,
+        "hits": 0,
+        "n": 100
+      },
+      "visible": {
+        "mm": 2.8135833740234375,
+        "deg": 1.2955862283706665,
+        "hits": 75,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 18.17734718322754,
+        "deg": 15.259973526000977,
+        "hits": 2,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 85,
+        "clean": 85
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 74,
+        "clean": 74
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 11,
+        "clean": 11
+      }
+    },
+    "direct_pose": {
+      "table": {
+        "mm": 8.883761405944824,
+        "deg": 7.299759864807129,
+        "hits": 40,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 158.90672302246094,
+        "deg": 126.60391235351562,
+        "hits": 0,
+        "n": 100
+      },
+      "visible": {
+        "mm": 6.422885417938232,
+        "deg": 4.9106950759887695,
+        "hits": 40,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 18.727266311645508,
+        "deg": 16.856019973754883,
+        "hits": 0,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 80,
+        "clean": 80
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 71,
+        "clean": 71
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 9,
+        "clean": 9
+      }
+    },
+    "base_ode": {
+      "table": {
+        "mm": 4.417701244354248,
+        "deg": 3.873645544052124,
+        "hits": 86,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 4.417703628540039,
+        "deg": 3.8736445903778076,
+        "hits": 86,
+        "n": 100
+      },
+      "visible": {
+        "mm": 1.837930679321289,
+        "deg": 1.5284572839736938,
+        "hits": 80,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 14.736784934997559,
+        "deg": 13.254401206970215,
+        "hits": 6,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 84,
+        "clean": 84
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 73,
+        "clean": 73
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 11,
+        "clean": 11
+      }
+    },
+    "reflow": {
+      "table": {
+        "mm": 4.478275775909424,
+        "deg": 3.8916332721710205,
+        "hits": 83,
+        "n": 100
+      },
+      "rotated": {
+        "mm": 4.478275775909424,
+        "deg": 3.891634464263916,
+        "hits": 83,
+        "n": 100
+      },
+      "visible": {
+        "mm": 1.9814544916152954,
+        "deg": 1.634682297706604,
+        "hits": 78,
+        "n": 80
+      },
+      "occluded": {
+        "mm": 14.465560913085938,
+        "deg": 12.919438362121582,
+        "hits": 5,
+        "n": 20
+      },
+      "physics_all": {
+        "n": 100,
+        "success": 85,
+        "clean": 85
+      },
+      "physics_visible": {
+        "n": 80,
+        "success": 74,
+        "clean": 74
+      },
+      "physics_occluded": {
+        "n": 20,
+        "success": 11,
+        "clean": 11
+      }
+    }
+  },
+  "training": {
+    "manifold_local": {
+      "parameters": 539783,
+      "selected": 1800,
+      "budget": 1800
+    },
+    "nlerp_local": {
+      "parameters": 539783,
+      "selected": 1800,
+      "budget": 1800
+    },
+    "manifold_world": {
+      "parameters": 543111,
+      "selected": 1800,
+      "budget": 1800
+    },
+    "direct_pose": {
+      "parameters": 523914,
+      "selected": 1800,
+      "budget": 1800
+    }
+  },
+  "parameters": {
+    "manifold_local": 539783,
+    "nlerp_local": 539783,
+    "manifold_world": 543111,
+    "direct_pose": 523914,
+    "base_ode": 539783,
+    "reflow": 539783
+  }
+}

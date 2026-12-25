@@ -1,0 +1,5312 @@
+{
+  "robot": "ur5e",
+  "base_m": [
+    0.4,
+    0.0,
+    0.1
+  ],
+  "seed": 42,
+  "integration_steps": {
+    "reflow_one": 1
+  },
+  "records": [
+    {
+      "trial": 1,
+      "placement_m_rad": [
+        0.06574945165343121,
+        -0.01466917445950744,
+        1.7429860037774967
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 149.38365233773524,
+      "mug_position_m": [
+        0.06574165266628217,
+        -0.014658721337056497,
+        0.049961320061628255
+      ],
+      "mug_rotation": [
+        [
+          -0.17134011130554022,
+          -0.9852119274031649,
+          -0.0001560780119601066
+        ],
+        [
+          0.9852119120289126,
+          -0.17134014192349784,
+          0.0002101474944970078
+        ],
+        [
+          -0.00023378224681272513,
+          -0.00011776322149119045,
+          0.9999999657388416
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09442170610065448,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3741433537083047,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 459.78019050766494,
+          "lift": 414.00018379446806
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.0815790678895865,
+        "target_error_deg": 5.901850277542469,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 2,
+      "placement_m_rad": [
+        0.08606350077873179,
+        0.04736832697424734,
+        2.964572867765326
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 135.88572565445818,
+      "mug_position_m": [
+        0.08605152322703569,
+        0.04736519535936636,
+        0.04996142190248943
+      ],
+      "mug_rotation": [
+        [
+          -0.9843728391658708,
+          -0.17609672203721713,
+          -0.00024083245251954323
+        ],
+        [
+          0.1760967416988781,
+          -0.9843728631018486,
+          -6.286261520775469e-05
+        ],
+        [
+          -0.00022599903033773021,
+          -0.00010429006119349044,
+          0.9999999690240104
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09786676199010222,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3039745852322663,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 573.9771235126188,
+          "lift": 535.1062903107721
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.537294136751113,
+        "target_error_deg": 1.5185771634571201,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 3,
+      "placement_m_rad": [
+        -0.09739743650696411,
+        0.11414936439282142,
+        0.004657010256441385
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 47.033938146640374,
+      "mug_position_m": [
+        -0.09738586913471371,
+        0.11414659414578511,
+        0.049961686944359644
+      ],
+      "mug_rotation": [
+        [
+          0.9999891289718118,
+          -0.0046570349371087075,
+          0.00023230107594791915
+        ],
+        [
+          0.004657048026430997,
+          0.999989154334122,
+          -5.583730844489607e-05
+        ],
+        [
+          -0.00023203852019184457,
+          5.691853870322312e-05,
+          0.9999999714592013
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09694925302456547,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3957908948368904,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 371.97684642205076,
+          "lift": 310.28270918155437
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.031298082811695,
+        "target_error_deg": 0.885549769101705,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 4,
+      "placement_m_rad": [
+        0.0626735284776847,
+        0.06865543326646892,
+        -2.237457979819937
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 74.4723196966633,
+      "mug_position_m": [
+        0.06266703482835684,
+        0.0686406912315885,
+        0.04996120730461762
+      ],
+      "mug_rotation": [
+        [
+          -0.6183655589677133,
+          0.785890589395331,
+          -0.00013031657145368098
+        ],
+        [
+          -0.7858905378461534,
+          -0.6183655674588144,
+          -0.0002958128196551533
+        ],
+        [
+          -0.00031305979184572546,
+          -8.050589914587419e-05,
+          0.9999999477561831
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09703305178729663,
+        "bilateral_hold": true,
+        "tracking_mm": 0.39763594986048073,
+        "tracking_deg": 0.0021151934950338993,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 526.873383893224,
+          "lift": 485.41611869562365
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3039097019448957,
+        "target_error_deg": 0.4163737391489988,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 5,
+      "placement_m_rad": [
+        -0.08925272815786899,
+        -0.011907374905063883,
+        -3.0540283754249935
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 134.3731686176868,
+      "mug_position_m": [
+        -0.08926404760743006,
+        -0.01191345728438767,
+        0.04996139833638643
+      ],
+      "mug_rotation": [
+        [
+          -0.9961686586418038,
+          0.08745256963554571,
+          -0.00022716497911135812
+        ],
+        [
+          -0.08745254365501531,
+          -0.9961686793644413,
+          -0.00012190804290157042
+        ],
+        [
+          -0.0002369558088501954,
+          -0.00010157481632227827,
+          0.9999999667672493
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09757604985571475,
+        "bilateral_hold": true,
+        "tracking_mm": 0.38436969277966015,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 734.9593610437306,
+          "lift": 706.0031849121876
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1974537338486464,
+        "target_error_deg": 0.3285670322387698,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 6,
+      "placement_m_rad": [
+        -0.0310084741841805,
+        0.10242359732366443,
+        -1.6986212601957915
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 47.63082128253989,
+      "mug_position_m": [
+        -0.031007442180334643,
+        0.10240987010121846,
+        0.04996153866340067
+      ],
+      "mug_rotation": [
+        [
+          -0.12747681411708117,
+          0.991841550569309,
+          2.0659835478976387e-05
+        ],
+        [
+          -0.9918415137625876,
+          -0.12747680363992314,
+          -0.0002758820181335985
+        ],
+        [
+          -0.00027099759884923185,
+          -5.5659843239415905e-05,
+          0.9999999617311413
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09682027648496194,
+        "bilateral_hold": true,
+        "tracking_mm": 0.4046231799156622,
+        "tracking_deg": 0.04945288525237171,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 518.8914055709458,
+          "lift": 477.92762599567067
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1376733292999102,
+        "target_error_deg": 0.8269061634858975,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 7,
+      "placement_m_rad": [
+        0.0345276288193595,
+        0.07746278718499919,
+        -2.3133292316336966
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 80.19278705155503,
+      "mug_position_m": [
+        0.03452117450385667,
+        0.07744793034090076,
+        0.0499612138286763
+      ],
+      "mug_rotation": [
+        [
+          -0.6761559711960973,
+          0.7367584989912316,
+          -0.00012953783603291563
+        ],
+        [
+          -0.7367584462119802,
+          -0.6761559752364905,
+          -0.00029847495759615045
+        ],
+        [
+          -0.0003074917435978718,
+          -0.00010637753002986584,
+          0.9999999470663236
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09646407827228662,
+        "bilateral_hold": true,
+        "tracking_mm": 0.38514478945783515,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 558.0703104864897,
+          "lift": 519.2477366428988
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7304483046178687,
+        "target_error_deg": 1.7299972534886336,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 8,
+      "placement_m_rad": [
+        -0.013580592281440526,
+        -0.06546270677165354,
+        1.1162623677373196
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 105.31786634167264,
+      "mug_position_m": [
+        -0.01358073444495206,
+        -0.06545083466057265,
+        0.04996157542355357
+      ],
+      "mug_rotation": [
+        [
+          0.43904350139142473,
+          -0.8984658056258934,
+          -2.64013099110673e-06
+        ],
+        [
+          0.898465780387494,
+          0.43904348835810963,
+          0.00023833386544330634
+        ],
+        [
+          -0.00021297569610339589,
+          -0.00010701100213563192,
+          0.9999999715949976
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09869676470024791,
+        "bilateral_hold": true,
+        "tracking_mm": 0.36359244319193185,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 411.07549391279724,
+          "lift": 357.6505978767943
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.2200311066731344,
+        "target_error_deg": 3.2840990939058345,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 9,
+      "placement_m_rad": [
+        0.01310034888380035,
+        -0.10468385853499793,
+        -2.3760964505709175
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 95.88785583385406,
+      "mug_position_m": [
+        0.013092720690333008,
+        -0.10469981644153491,
+        0.049960878564054796
+      ],
+      "mug_rotation": [
+        [
+          -0.7210384383217766,
+          0.6928950476093035,
+          -0.00015316982066034695
+        ],
+        [
+          -0.6928949844841178,
+          -0.7210384436606948,
+          -0.00032131000076906374
+        ],
+        [
+          -0.00033307543738495015,
+          -0.00012554626066180842,
+          0.9999999366494424
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09610410170864411,
+        "bilateral_hold": true,
+        "tracking_mm": 0.313353003853625,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 636.3697533984292,
+          "lift": 602.9040582945576
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4190510589545406,
+        "target_error_deg": 0.34026739742797163,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 10,
+      "placement_m_rad": [
+        0.0786314812782197,
+        0.03159945578929557,
+        0.0397721333542127
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 55.22586776149356,
+      "mug_position_m": [
+        0.07864290721008851,
+        0.03159655628398478,
+        0.04996167175196864
+      ],
+      "mug_rotation": [
+        [
+          0.9992091581258937,
+          -0.03976186238800546,
+          0.00022938347933946802
+        ],
+        [
+          0.03976187668595698,
+          0.9992091821963995,
+          -5.811035735565686e-05
+        ],
+        [
+          -0.00022689150276766106,
+          6.718511887103239e-05,
+          0.9999999720032027
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 242.94382166038417,
+          "lift": 130.64040231584198
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.5881854827465514,
+        "target_error_deg": 1.3809850008328226,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 11,
+      "placement_m_rad": [
+        0.06194105762048971,
+        -0.0349137676488316,
+        1.2205868813683045
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 117.98331768435702,
+      "mug_position_m": [
+        0.061941213349332905,
+        -0.03490205830269202,
+        0.04996167582018251
+      ],
+      "mug_rotation": [
+        [
+          0.34309447303582213,
+          -0.9393009009707002,
+          2.8111911111892084e-06
+        ],
+        [
+          0.9393008747753909,
+          0.34309446417137784,
+          0.00023516194593431239
+        ],
+        [
+          -0.00022185233179809947,
+          -7.804220964851058e-05,
+          0.999999972345478
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0986530916662125,
+        "bilateral_hold": true,
+        "tracking_mm": 0.39680319004982817,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 379.2013727656277,
+          "lift": 320.5016931650745
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8918714811873794,
+        "target_error_deg": 1.3513906502992377,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 12,
+      "placement_m_rad": [
+        0.11296752585477679,
+        0.09434906911732743,
+        0.5096706872250016
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 87.50611229076911,
+      "mug_position_m": [
+        0.11297973415998216,
+        0.09435201216117561,
+        0.049961570322099476
+      ],
+      "mug_rotation": [
+        [
+          0.8729050754329114,
+          -0.48789001747107635,
+          0.0002452254862206374
+        ],
+        [
+          0.48789001862492715,
+          0.8729051072293214,
+          5.915351244622135e-05
+        ],
+        [
+          -0.0002429189875656501,
+          6.800766579550297e-05,
+          0.9999999681826625
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0996157382813039,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3637492443589645,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 302.93678184935743,
+          "lift": 224.53913530385145
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.6543028996043856,
+        "target_error_deg": 2.0601592748356667,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 13,
+      "placement_m_rad": [
+        0.06681203929770285,
+        -0.07328671011552779,
+        -1.886365214347092
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 62.15934116003912,
+      "mug_position_m": [
+        0.06681191955177576,
+        -0.07330417222570894,
+        0.049960889200117195
+      ],
+      "mug_rotation": [
+        [
+          -0.3103569206841752,
+          0.9506201038145574,
+          -2.653213405952445e-06
+        ],
+        [
+          -0.950620045077051,
+          -0.3103569024864098,
+          -0.00035068040921072956
+        ],
+        [
+          -0.0003341872901039415,
+          -0.00010631389409934279,
+          0.9999999385081051
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09557603106644287,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3915954393927065,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 534.3333668746131,
+          "lift": 493.5581047402669
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.3850121557423787,
+        "target_error_deg": 0.5351169036713426,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 14,
+      "placement_m_rad": [
+        -0.007986959105511796,
+        -0.10948709621106509,
+        1.9108707544613468
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 148.15352102308137,
+      "mug_position_m": [
+        -0.00799586600338503,
+        -0.10947921380454781,
+        0.049961461298015306
+      ],
+      "mug_rotation": [
+        [
+          -0.3335572573831265,
+          -0.9427298255537206,
+          -0.0001790488737977617
+        ],
+        [
+          0.9427298194515361,
+          -0.3335572852414875,
+          0.00015804810743119864
+        ],
+        [
+          -0.00020871972101723654,
+          -0.00011607661921902032,
+          0.9999999714811485
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09834082179050309,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3560438195887041,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 531.3558242787111,
+          "lift": 492.76182295954396
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1513933020632536,
+        "target_error_deg": 2.4825867210162507,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 15,
+      "placement_m_rad": [
+        -0.08297052190378851,
+        0.04393174877818912,
+        1.353442911863734
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 121.56184211662038,
+      "mug_position_m": [
+        -0.08297074934989111,
+        0.04394447996789558,
+        0.04996160503678397
+      ],
+      "mug_rotation": [
+        [
+          0.2156458901480819,
+          -0.9764716329949819,
+          -4.2843668749302445e-06
+        ],
+        [
+          0.97647160134432,
+          0.21564588203684132,
+          0.00025559462623064665
+        ],
+        [
+          -0.00024865699598646766,
+          -5.9301493273683734e-05,
+          0.9999999673265155
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09849582410263831,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3569669120977487,
+        "tracking_deg": 0.017589562753572555,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 542.0531162442849,
+          "lift": 502.7391428488113
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8708099264198605,
+        "target_error_deg": 1.8821952121500232,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 16,
+      "placement_m_rad": [
+        0.0587429174178761,
+        0.1122023357842104,
+        1.5015807820530807
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 141.50258695228868,
+      "mug_position_m": [
+        0.05873880601910625,
+        0.11221368322389015,
+        0.04996149753506027
+      ],
+      "mug_rotation": [
+        [
+          0.06916006953610782,
+          -0.9976055723148788,
+          -8.287379128440217e-05
+        ],
+        [
+          0.9976055510385046,
+          0.06916004909086854,
+          0.00022835698326581228
+        ],
+        [
+          -0.00022207864350941406,
+          -9.846853906264536e-05,
+          0.9999999704925118
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09785870554477152,
+        "bilateral_hold": true,
+        "tracking_mm": 0.35818914465108415,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 499.70690866399246,
+          "lift": 456.74989107058326
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.327309303567396,
+        "target_error_deg": 3.3342716230135605,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 17,
+      "placement_m_rad": [
+        -0.04180191404684354,
+        -0.031089670551631463,
+        -2.31813251461289
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 90.87648439745209,
+      "mug_position_m": [
+        -0.04180863312969553,
+        -0.031105411185302082,
+        0.04996103576345186
+      ],
+      "mug_rotation": [
+        [
+          -0.6796869512788485,
+          0.7335023040013274,
+          -0.0001352257677455305
+        ],
+        [
+          -0.7335022450707601,
+          -0.679686954911803,
+          -0.0003159095994162871
+        ],
+        [
+          -0.0003236316093325534,
+          -0.00011553122827421466,
+          0.9999999409575564
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09600200174628794,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3413178279960142,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 646.8567733057911,
+          "lift": 613.8986669877418
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 5.005227851426132,
+        "target_error_deg": 4.030384990001953,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 18,
+      "placement_m_rad": [
+        -0.007306605293806098,
+        -0.07452687381977144,
+        -2.3640245727863602
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 94.32539491356583,
+      "mug_position_m": [
+        -0.007313749341054182,
+        -0.07454130626420133,
+        0.0499611968496361
+      ],
+      "mug_rotation": [
+        [
+          -0.712621451962546,
+          0.7015487478304644,
+          -0.0001435977090222294
+        ],
+        [
+          -0.7015486959278284,
+          -0.7126214585728512,
+          -0.0002898680169779838
+        ],
+        [
+          -0.000305687353198145,
+          -0.00010582538163358584,
+          0.9999999476781148
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09682179405143396,
+        "bilateral_hold": true,
+        "tracking_mm": 0.32240764080358175,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 639.5040137275985,
+          "lift": 606.870466309601
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.3989415763869235,
+        "target_error_deg": 1.0864597536750251,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 19,
+      "placement_m_rad": [
+        -0.0888188387194868,
+        -0.005830817705775898,
+        2.6864547383843114
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 165.0948448657714,
+      "mug_position_m": [
+        -0.08882681716346386,
+        -0.00582889865359706,
+        0.04996184532513624
+      ],
+      "mug_rotation": [
+        [
+          -0.8982003754141148,
+          -0.43958623726994245,
+          -0.00016002749226676734
+        ],
+        [
+          0.43958623698754734,
+          -0.8982003889690556,
+          3.881965994196907e-05
+        ],
+        [
+          -0.00016080134404574176,
+          -3.5478050006777177e-05,
+          0.9999999864421183
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09703765672532307,
+        "bilateral_hold": true,
+        "tracking_mm": 0.25239342149830063,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 698.1828259750453,
+          "lift": 667.2721781623402
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 16.810585737062077,
+        "target_error_deg": 15.045199950941186,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 20,
+      "placement_m_rad": [
+        -0.06554175622778781,
+        0.04075535872380248,
+        -0.6435351876939284
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 7.87559539174685,
+      "mug_position_m": [
+        -0.06553414915176742,
+        0.04074579516901441,
+        0.049961674799622095
+      ],
+      "mug_rotation": [
+        [
+          0.7999795868529931,
+          0.600027197144404,
+          0.00015266153669394477
+        ],
+        [
+          -0.6000271695959078,
+          0.799979599008644,
+          -0.00019213717075802002
+        ],
+        [
+          -0.00023741364294565587,
+          6.210474471347436e-05,
+          0.9999999698888806
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09665213620157667,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37374674895412824,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 373.9501319768951,
+          "lift": 313.61513816356654
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.7267449961312581,
+        "target_error_deg": 0.5128875710866219,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 21,
+      "placement_m_rad": [
+        -0.015083539470640617,
+        0.07984276705388099,
+        -1.2506762551768746
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 22.150485222301597,
+      "mug_position_m": [
+        -0.015082611467076037,
+        0.0798306673819427,
+        0.049961684479295984
+      ],
+      "mug_rotation": [
+        [
+          0.3146807030856499,
+          0.949197584670443,
+          1.9008415833971306e-05
+        ],
+        [
+          -0.9491975553350571,
+          0.3146806982289948,
+          -0.00024312150271682783
+        ],
+        [
+          -0.0002367519247271225,
+          5.8462903569773294e-05,
+          0.9999999702653078
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09649286657566668,
+        "bilateral_hold": true,
+        "tracking_mm": 0.38605286173238684,
+        "tracking_deg": 0.0044632415192284785,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 422.45158865497353,
+          "lift": 370.1551595413422
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2920796462403474,
+        "target_error_deg": 1.338313198208613,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 22,
+      "placement_m_rad": [
+        0.048063624480539774,
+        -0.04503200606831015,
+        -0.0717285585146743
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 42.37829912190821,
+      "mug_position_m": [
+        0.048075137122183975,
+        -0.045036441028917205,
+        0.0499615600864077
+      ],
+      "mug_rotation": [
+        [
+          0.9974285882534549,
+          0.07166699242789154,
+          0.00023136780611126927
+        ],
+        [
+          -0.07166697352226395,
+          0.9974286124752249,
+          -8.900510060159435e-05
+        ],
+        [
+          -0.0002371515976918582,
+          7.21948014059243e-05,
+          0.9999999692735152
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 260.7324704440508,
+          "lift": 162.35806307775115
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1365062575038887,
+        "target_error_deg": 0.797256185455277,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 23,
+      "placement_m_rad": [
+        0.07974235233484825,
+        0.07314344579923243,
+        1.0233060287015112
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 113.702962877845,
+      "mug_position_m": [
+        0.07974532117294345,
+        0.07315157079550552,
+        0.0499618140545983
+      ],
+      "mug_rotation": [
+        [
+          0.5205462255333086,
+          -0.8538334869950189,
+          5.9740719126853884e-05
+        ],
+        [
+          0.8538334720822746,
+          0.520546227856509,
+          0.00016314499104225477
+        ],
+        [
+          -0.00017039646257829843,
+          -3.3915883664937545e-05,
+          0.9999999849073795
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09784462830851098,
+        "bilateral_hold": true,
+        "tracking_mm": 0.28738189405824693,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 60.0,
+          "height_mm": 90.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 399.63855308953674,
+          "lift": 342.81890482308586
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9807077440221554,
+        "target_error_deg": 2.4571344789486513,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 24,
+      "placement_m_rad": [
+        -0.02700518903275813,
+        -0.05080125505674141,
+        2.8627653542868297
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 154.43582918897138,
+      "mug_position_m": [
+        -0.0270167227067032,
+        -0.05080129877136559,
+        0.049961655209173096
+      ],
+      "mug_rotation": [
+        [
+          -0.9613788461827887,
+          -0.2752283791492584,
+          -0.00023113442211693028
+        ],
+        [
+          0.2752283867185144,
+          -0.96137887179996,
+          -9.793005319729296e-07
+        ],
+        [
+          -0.00022193821867079534,
+          -6.455623292985319e-05,
+          0.9999999732879591
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 630.3526090545417,
+          "lift": 596.2275542953439
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 29.236244111596065,
+        "target_error_deg": 26.909824360469834,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 25,
+      "placement_m_rad": [
+        0.043798920953994125,
+        -0.08645940393376564,
+        -1.341797929547435
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 33.4080514147001,
+      "mug_position_m": [
+        0.043800123163632895,
+        -0.08647724798584523,
+        0.049960830981909045
+      ],
+      "mug_rotation": [
+        [
+          0.22700277013462788,
+          0.973894112207951,
+          2.3619745967454967e-05
+        ],
+        [
+          -0.9738940479941238,
+          0.22700276386044915,
+          -0.000358442933191738
+        ],
+        [
+          -0.0003544472098142756,
+          5.8364408756868264e-05,
+          0.9999999354803836
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09587453736211168,
+        "bilateral_hold": true,
+        "tracking_mm": 0.41547085139108775,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 477.80715309213883,
+          "lift": 432.6878581420073
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.154469832168613,
+        "target_error_deg": 1.2288657915347831,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 26,
+      "placement_m_rad": [
+        -0.07202203140597399,
+        -0.11823305525975868,
+        2.6691500814193665
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 172.402297290149,
+      "mug_position_m": [
+        -0.0720312910714714,
+        -0.1182302009703079,
+        0.04996179624435188
+      ],
+      "mug_rotation": [
+        [
+          -0.8904593272018423,
+          -0.45506280004649274,
+          -0.00018604593758860094
+        ],
+        [
+          0.455062797659233,
+          -0.8904593460060097,
+          5.742041415721078e-05
+        ],
+        [
+          -0.00019179623835842985,
+          -3.3532041494122717e-05,
+          0.9999999810449037
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.095062828035097,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2905269522323357,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 669.739021101447,
+          "lift": 637.8218897723784
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 16.886174571049835,
+        "target_error_deg": 14.484448218018244,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 27,
+      "placement_m_rad": [
+        0.06886185060051322,
+        0.0395642055820877,
+        -2.98539586256771
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 118.35838404131977,
+      "mug_position_m": [
+        0.0688515457093147,
+        0.039557161187385836,
+        0.04996144732875819
+      ],
+      "mug_rotation": [
+        [
+          -0.9878260482783263,
+          0.1555623846416356,
+          -0.0002069479080876032
+        ],
+        [
+          -0.15556235748733263,
+          -0.987826064096756,
+          -0.0001415065303151561
+        ],
+        [
+          -0.00022644163081742352,
+          -0.0001075905321876183,
+          0.9999999685742337
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09673932107352763,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3146845277828704,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 585.064118017073,
+          "lift": 548.8859935107172
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8613790813257887,
+        "target_error_deg": 1.5598887328525026,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 28,
+      "placement_m_rad": [
+        0.04923969087032043,
+        0.0673749674452723,
+        0.3468195285329818
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 72.66569188796167,
+      "mug_position_m": [
+        0.04925075954307329,
+        0.06737583217134363,
+        0.04996169988717368
+      ],
+      "mug_rotation": [
+        [
+          0.9404584841733824,
+          -0.3399085026224011,
+          0.00022224154436226265
+        ],
+        [
+          0.3399085073123819,
+          0.9404585085751015,
+          1.7474768176357467e-05
+        ],
+        [
+          -0.0002149487736388597,
+          5.910749761655671e-05,
+          0.9999999751516656
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09925520212951104,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3714535884065918,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 297.681352887666,
+          "lift": 217.09598773726998
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.2656857867038767,
+        "target_error_deg": 4.016675205825917,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 29,
+      "placement_m_rad": [
+        -0.009860213870798412,
+        0.016497887028694508,
+        0.8417904532423379
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 94.74786578658673,
+      "mug_position_m": [
+        -0.009856883732842308,
+        0.01650524870754222,
+        0.04996171966437918
+      ],
+      "mug_rotation": [
+        [
+          0.6661285815301148,
+          -0.7458369180603318,
+          6.728255133966774e-05
+        ],
+        [
+          0.7458369049914381,
+          0.666128583183212,
+          0.00014771295693518497
+        ],
+        [
+          -0.00015498860715496156,
+          -4.821401262574841e-05,
+          0.9999999868269696
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09788144151371103,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3558050794605872,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 384.01029049036305,
+          "lift": 325.9031517033577
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8380781099287488,
+        "target_error_deg": 1.405205777467343,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 30,
+      "placement_m_rad": [
+        -0.0864487204493622,
+        -0.09251278235136637,
+        -2.4762196422745957
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 106.14803665167932,
+      "mug_position_m": [
+        -0.08645843517475704,
+        -0.09252526479855583,
+        0.04996131556073765
+      ],
+      "mug_rotation": [
+        [
+          -0.7866862909399498,
+          0.6173529311621041,
+          -0.0001950197402901574
+        ],
+        [
+          -0.617352885115111,
+          -0.7866863113802247,
+          -0.0002504536295770456
+        ],
+        [
+          -0.00030803764247477086,
+          -7.663243758188591e-05,
+          0.9999999496201368
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0963318199870605,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3626331562868397,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 725.2409069342469,
+          "lift": 696.0731371195856
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4804046280643561,
+        "target_error_deg": 0.7025813922905724,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 31,
+      "placement_m_rad": [
+        0.04041671082971318,
+        -0.006936910525648196,
+        -2.2598129593023137
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 81.19727185668243,
+      "mug_position_m": [
+        0.040411034151884476,
+        -0.006954922486694435,
+        0.049960761224144834
+      ],
+      "mug_rotation": [
+        [
+          -0.6357781444878738,
+          0.7718718403497605,
+          -0.00011430934900956634
+        ],
+        [
+          -0.7718717685988966,
+          -0.6357781389601973,
+          -0.00036174620510565856
+        ],
+        [
+          -0.00035189709425350083,
+          -0.00014175817167020314,
+          0.9999999280365239
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09627541098116899,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37030164891820105,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 567.5762469265527,
+          "lift": 529.5046399161029
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.6765703398601735,
+        "target_error_deg": 0.7969750683055361,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 32,
+      "placement_m_rad": [
+        0.01565666555548531,
+        0.06359972577984613,
+        -0.5082197204330194
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 21.396594980110304,
+      "mug_position_m": [
+        0.015665411673399344,
+        0.06359210854723157,
+        0.04996172554592116
+      ],
+      "mug_rotation": [
+        [
+          0.8736122607768815,
+          0.4866226330480294,
+          0.00017557251985760171
+        ],
+        [
+          -0.48662261138683954,
+          0.8736122770888599,
+          -0.0001529923872999596
+        ],
+        [
+          -0.00022783186721123865,
+          4.821846724989606e-05,
+          0.9999999728838098
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09628030585096761,
+        "bilateral_hold": true,
+        "tracking_mm": 0.035157374461803906,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 0,
+          "height_mm": 100.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 290.244823483913,
+          "lift": 208.11229936383785
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0920408588020756,
+        "target_error_deg": 1.6540398345576783,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 33,
+      "placement_m_rad": [
+        0.0323323968001418,
+        0.012859056157918991,
+        2.929421500116283
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 143.27467107909197,
+      "mug_position_m": [
+        0.032319827195520255,
+        0.012856987477934938,
+        0.04996146567617741
+      ],
+      "mug_rotation": [
+        [
+          -0.9775760266630567,
+          -0.2105826403706167,
+          -0.00025232560368693905
+        ],
+        [
+          0.2105826570759774,
+          -0.9775760547575086,
+          -4.1274274703819504e-05
+        ],
+        [
+          -0.00023797582242007212,
+          -9.348413754105506e-05,
+          0.9999999673141114
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09868145304323803,
+        "bilateral_hold": true,
+        "tracking_mm": 0.27658770038751224,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 615.4740120219457,
+          "lift": 582.2492342823692
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.4424916036592124,
+        "target_error_deg": 1.9635308864145604,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 34,
+      "placement_m_rad": [
+        0.014209718578899244,
+        -0.04705197646497307,
+        0.6034531593462247
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 78.77537499179603,
+      "mug_position_m": [
+        0.014220388818828228,
+        -0.04704821377001117,
+        0.04996168950193613
+      ],
+      "mug_rotation": [
+        [
+          0.8233808924291768,
+          -0.5674890837140207,
+          0.00021412135345257342
+        ],
+        [
+          0.5674890818536373,
+          0.8233809181157568,
+          7.523144099747345e-05
+        ],
+        [
+          -0.00021899645811210993,
+          5.9567399248826376e-05,
+          0.9999999742461381
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.10084504732540026,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3831789342324784,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 304.75455651828696,
+          "lift": 227.25012567625475
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.0078518776294607,
+        "target_error_deg": 1.5624064661945645,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 35,
+      "placement_m_rad": [
+        -0.11260371970369454,
+        -0.015187826584233038,
+        2.720765143626017
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 164.8252289463563,
+      "mug_position_m": [
+        -0.11261240863627414,
+        -0.015186822645682994,
+        0.04996174971248395
+      ],
+      "mug_rotation": [
+        [
+          -0.9127511058553202,
+          -0.408516080915989,
+          -0.00017433569288680825
+        ],
+        [
+          0.40851608385326255,
+          -0.912751120969805,
+          2.0038985825554755e-05
+        ],
+        [
+          -0.00016731134706246838,
+          -5.2928328061469726e-05,
+          0.9999999846027537
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 721.2987871371641,
+          "lift": 691.3359558477393
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 17.310724411649336,
+        "target_error_deg": 16.046935844281755,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 36,
+      "placement_m_rad": [
+        -0.06849967852331298,
+        -0.02195312550608733,
+        1.9123560330591438
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 150.64392850136173,
+      "mug_position_m": [
+        -0.06850822187232601,
+        -0.021943947060316386,
+        0.04996148145539977
+      ],
+      "mug_rotation": [
+        [
+          -0.33495709535539026,
+          -0.9422333654188384,
+          -0.0001713550978199406
+        ],
+        [
+          0.9422333525578352,
+          -0.33495712438980213,
+          0.0001847921439429497
+        ],
+        [
+          -0.0002315139345056285,
+          -9.955904851713286e-05,
+          0.9999999682446463
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 674.7955552291714,
+          "lift": 643.6013282875642
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 32.18316787961544,
+        "target_error_deg": 28.093679265954293,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 37,
+      "placement_m_rad": [
+        0.08481673758435987,
+        -0.06385452339231822,
+        -0.2049474418515218
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 36.07858861790531,
+      "mug_position_m": [
+        0.08482634979197196,
+        -0.06385992790502432,
+        0.04996168227368209
+      ],
+      "mug_rotation": [
+        [
+          0.9790716880788033,
+          0.20351558247997417,
+          0.00019310712114497825
+        ],
+        [
+          -0.2035155645315447,
+          0.9790717048249327,
+          -0.00010864900947541792
+        ],
+        [
+          -0.00021117748476251052,
+          6.707486434030563e-05,
+          0.9999999754525164
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 261.13312105295046,
+          "lift": 165.708311025256
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8826356215668167,
+        "target_error_deg": 1.2934494211509429,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 38,
+      "placement_m_rad": [
+        -0.10600734199462415,
+        -0.05246786591472083,
+        1.7892215203631237
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 139.884056856039,
+      "mug_position_m": [
+        -0.10601376645604459,
+        -0.05245726885448182,
+        0.049961537218222545
+      ],
+      "mug_rotation": [
+        [
+          -0.21669240542911622,
+          -0.9762399217445057,
+          -0.00012892486937178126
+        ],
+        [
+          0.976239901834826,
+          -0.21669242909824799,
+          0.00021268997842990465
+        ],
+        [
+          -0.0002355734910135967,
+          -7.977329878293274e-05,
+          0.9999999690706736
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09604642721871554,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3441714577829426,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 604.1246582150494,
+          "lift": 568.7085839439209
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.9724089949203076,
+        "target_error_deg": 3.0497973445028004,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 39,
+      "placement_m_rad": [
+        -0.049537498135995936,
+        0.03885996353445481,
+        -3.0295208345782476
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 128.07970015670531,
+      "mug_position_m": [
+        -0.04954770300495334,
+        0.03885384444051865,
+        0.04996152258249293
+      ],
+      "mug_rotation": [
+        [
+          -0.9937264918891253,
+          0.11183745943069873,
+          -0.00020490441328041431
+        ],
+        [
+          -0.11183743586168671,
+          -0.9937265080402192,
+          -0.00012311813365368873
+        ],
+        [
+          -0.00021738816636885383,
+          -9.94297668655917e-05,
+          0.9999999714280526
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09711251547099795,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2526808762474791,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 696.2327830950848,
+          "lift": 665.5639304589089
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.260944479464453,
+        "target_error_deg": 1.7918636749428862,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 40,
+      "placement_m_rad": [
+        0.013687716561906815,
+        0.06813557018553923,
+        -2.455820696744471
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 90.08773661173531,
+      "mug_position_m": [
+        0.013678251633419717,
+        0.06812179710256246,
+        0.049961140809835394
+      ],
+      "mug_rotation": [
+        [
+          -0.773930173806063,
+          0.6332709135347577,
+          -0.00019011410354868806
+        ],
+        [
+          -0.6332708599693898,
+          -0.7739301914621062,
+          -0.0002768701121414664
+        ],
+        [
+          -0.00032246883340537977,
+          -9.388441216476184e-05,
+          0.9999999435997837
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09686505374546779,
+        "bilateral_hold": true,
+        "tracking_mm": 0.36274827088660766,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 594.2269360162644,
+          "lift": 557.9778510519222
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.0346564651000976,
+        "target_error_deg": 1.294337603052985,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 41,
+      "placement_m_rad": [
+        0.03943524967857301,
+        -0.022467153254383074,
+        2.069861032795731
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 165.90002492546466,
+      "mug_position_m": [
+        0.03942622978995952,
+        -0.022459299477925115,
+        0.04996161171138559
+      ],
+      "mug_rotation": [
+        [
+          -0.4786047287701422,
+          -0.8780304555320583,
+          -0.00018098901046996728
+        ],
+        [
+          0.8780304452764275,
+          -0.4786047557399387,
+          0.00015795818815372354
+        ],
+        [
+          -0.0002253143010472247,
+          -8.331432565474953e-05,
+          0.9999999711460925
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09620065768430912,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3288505108586441,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 548.317239622067,
+          "lift": 507.5614602077463
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 5.50686001804389,
+        "target_error_deg": 4.275512450998739,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 42,
+      "placement_m_rad": [
+        0.0753648923198483,
+        -0.07992649922215106,
+        1.8649567682844816
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 152.9267497833848,
+      "mug_position_m": [
+        0.0753575351242474,
+        -0.07991675608404643,
+        0.049961529958789386
+      ],
+      "mug_rotation": [
+        [
+          -0.289936671701849,
+          -0.9570458216351606,
+          -0.00014728589129694498
+        ],
+        [
+          0.9570458053382406,
+          -0.2899366968780668,
+          0.00019567297679401962
+        ],
+        [
+          -0.0002299715896670085,
+          -8.422657281759411e-05,
+          0.9999999700094754
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09936807294991057,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3698966496858162,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 464.8860692520635,
+          "lift": 419.78895692349624
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 4.179684341873594,
+        "target_error_deg": 4.139736216125254,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 43,
+      "placement_m_rad": [
+        -0.11454910244787347,
+        -0.09838851341384597,
+        -1.6798677618149396
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 62.21205927313729,
+      "mug_position_m": [
+        -0.11455475817475395,
+        -0.09840534435918316,
+        0.04996082508063327
+      ],
+      "mug_rotation": [
+        [
+          -0.10885460708460548,
+          0.9940576752078338,
+          -0.0001134762361663981
+        ],
+        [
+          -0.9940576207151626,
+          -0.1088546396803618,
+          -0.0003378138126674935
+        ],
+        [
+          -0.0003481588280735196,
+          7.602932748560894e-05,
+          0.9999999365024856
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09747055022865247,
+        "bilateral_hold": true,
+        "tracking_mm": 0.36674824957693036,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 659.3022715826587,
+          "lift": 628.0390564422106
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4279875220293226,
+        "target_error_deg": 1.9120219528159306,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 44,
+      "placement_m_rad": [
+        0.053366244143148056,
+        -0.009149464739667032,
+        0.19333103955990394
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 60.08153686423903,
+      "mug_position_m": [
+        0.053378139476093545,
+        -0.009150292454864128,
+        0.04996168091922713
+      ],
+      "mug_rotation": [
+        [
+          0.981369629677441,
+          -0.1921291047826946,
+          0.00023883501176830092
+        ],
+        [
+          0.19212911418056147,
+          0.9813696567557257,
+          -1.68327688957274e-05
+        ],
+        [
+          -0.00023115136870135707,
+          6.240632742399358e-05,
+          0.9999999713372472
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 254.01867025361935,
+          "lift": 151.44776513090537
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9378291320589403,
+        "target_error_deg": 1.2152071541065497,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 45,
+      "placement_m_rad": [
+        -0.08129477303193557,
+        0.0002507460248072496,
+        0.6661170469508941
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 79.87531029056122,
+      "mug_position_m": [
+        -0.08128885076756667,
+        0.00025906683883940485,
+        0.04996168872948392
+      ],
+      "mug_rotation": [
+        [
+          0.786226968585457,
+          -0.6179378121188519,
+          0.00011925892042779034
+        ],
+        [
+          0.6179377922554119,
+          0.7862269755252211,
+          0.00016691007055822884
+        ],
+        [
+          -0.00019690462413369964,
+          -5.753460480546837e-05,
+          0.9999999789591694
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09895282295337071,
+        "bilateral_hold": true,
+        "tracking_mm": 0.0251077686715195,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 0,
+          "height_mm": 100.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 400.67740496898944,
+          "lift": 344.36906682513086
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8524002234504136,
+        "target_error_deg": 2.5051159732553936,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 46,
+      "placement_m_rad": [
+        -0.08344509534883958,
+        0.047116890018656654,
+        2.3105719912430267
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 176.54365432068587,
+      "mug_position_m": [
+        -0.08345325107133904,
+        0.04712444233186063,
+        0.049961790802104625
+      ],
+      "mug_rotation": [
+        [
+          -0.6741220757081409,
+          -0.7386199294264636,
+          -0.00016400303191260957
+        ],
+        [
+          0.7386199141152879,
+          -0.6741220953914258,
+          0.00015158297774056086
+        ],
+        [
+          -0.0002225202758444614,
+          -1.8950473749450693e-05,
+          0.9999999750628034
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09816518234897938,
+        "bilateral_hold": true,
+        "tracking_mm": 0.25883494690645686,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 691.5018914218425,
+          "lift": 660.6118516698988
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.471598861771814,
+        "target_error_deg": 1.839580459701849,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 47,
+      "placement_m_rad": [
+        -0.012922493862232626,
+        -0.028554905736844202,
+        0.6478413760557351
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 80.84354019564711,
+      "mug_position_m": [
+        -0.012915578785307058,
+        -0.028548475204386827,
+        0.049961829598007226
+      ],
+      "mug_rotation": [
+        [
+          0.7973883695854842,
+          -0.6034664603209671,
+          0.00013898736148961364
+        ],
+        [
+          0.6034664468115479,
+          0.7973883814703067,
+          0.0001291077485004546
+        ],
+        [
+          -0.00018873910321061033,
+          -1.907480788778092e-05,
+          0.9999999820068517
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09856616116272494,
+        "bilateral_hold": true,
+        "tracking_mm": 0.18673021871478912,
+        "tracking_deg": 0.08696894985477345,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 40.0,
+          "height_mm": 70.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 337.5584512239156,
+          "lift": 270.0104051110762
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0833551818703542,
+        "target_error_deg": 1.8474973201551876,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 48,
+      "placement_m_rad": [
+        -0.047637098604509626,
+        0.03126782234853323,
+        -0.5493290313693802
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 13.722155344804976,
+      "mug_position_m": [
+        -0.047629288455892,
+        0.03125855884238413,
+        0.04996158655502157
+      ],
+      "mug_rotation": [
+        [
+          0.8528751376373893,
+          0.5221149059269261,
+          0.00015687230834403855
+        ],
+        [
+          -0.5221148784125005,
+          0.8528751486056687,
+          -0.00018609448670042674
+        ],
+        [
+          -0.0002309551987081491,
+          7.680999476084981e-05,
+          0.9999999703799598
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09700086039594848,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3680195982169328,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 349.1707049073062,
+          "lift": 285.3183297529355
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1516342494867242,
+        "target_error_deg": 1.2856233054807842,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 49,
+      "placement_m_rad": [
+        -0.033164973467186304,
+        -0.09896401936413576,
+        -0.7905249698727341
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 7.2866678478745674,
+      "mug_position_m": [
+        -0.033158984116045016,
+        -0.09897433369202568,
+        0.049961641249520336
+      ],
+      "mug_rotation": [
+        [
+          0.7034724137459184,
+          0.7107225539190839,
+          0.00012020493705077002
+        ],
+        [
+          -0.7107225263032545,
+          0.7034724214361071,
+          -0.00020708437973005495
+        ],
+        [
+          -0.00023174039737417399,
+          6.0245791922931125e-05,
+          0.9999999713334163
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0972236048092953,
+        "bilateral_hold": true,
+        "tracking_mm": 0.38119629063147575,
+        "tracking_deg": 0.010366021217018167,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 430.48704205311265,
+          "lift": 380.3497577794453
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9867515957383943,
+        "target_error_deg": 1.2494806541995958,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 50,
+      "placement_m_rad": [
+        -0.09167858349107633,
+        0.11085543949188348,
+        -0.4656965858967683
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 20.215115799782517,
+      "mug_position_m": [
+        -0.09167008502839138,
+        0.11084792682069346,
+        0.04996169667527293
+      ],
+      "mug_rotation": [
+        [
+          0.8935089635817184,
+          0.44904532380653117,
+          0.00017078234971982736
+        ],
+        [
+          -0.4490453021888897,
+          0.893508978004321,
+          -0.00015102239023115756
+        ],
+        [
+          -0.00022041146088272595,
+          5.825084753460689e-05,
+          0.9999999740128129
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09585664282020706,
+        "bilateral_hold": true,
+        "tracking_mm": 0.29107142729989505,
+        "tracking_deg": 0.004702530217383159,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 60.0,
+          "height_mm": 90.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 367.16933067035984,
+          "lift": 304.5207145673954
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.014942915811999,
+        "target_error_deg": 1.8038823758583389,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 51,
+      "placement_m_rad": [
+        0.09805936576982568,
+        0.04792971211457989,
+        0.9546107876288197
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 109.81694526858537,
+      "mug_position_m": [
+        0.09806293936669759,
+        0.04793775799966814,
+        0.04996180193792261
+      ],
+      "mug_rotation": [
+        [
+          0.5779265221613785,
+          -0.8160888002150379,
+          7.173585083095738e-05
+        ],
+        [
+          0.8160887850087706,
+          0.5779265255726889,
+          0.00016131456090954073
+        ],
+        [
+          -0.00017310505749961876,
+          -3.468513981423435e-05,
+          0.9999999844157894
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09931543752426542,
+        "bilateral_hold": true,
+        "tracking_mm": 0.29800959884628997,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 60.0,
+          "height_mm": 90.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 357.8013657885624,
+          "lift": 294.92275274299874
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.6853378415574314,
+        "target_error_deg": 1.9473346543668022,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 52,
+      "placement_m_rad": [
+        -0.056191209249715296,
+        0.11260233056345373,
+        2.3090117379523516
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 178.89812593718315,
+      "mug_position_m": [
+        -0.056197824397065894,
+        0.11260719286792029,
+        0.049961768437015865
+      ],
+      "mug_rotation": [
+        [
+          -0.6729688635985477,
+          -0.7396707990958652,
+          -0.00013263394341310382
+        ],
+        [
+          0.7396707933885899,
+          -0.6729688758834473,
+          9.746826361762867e-05
+        ],
+        [
+          -0.00016135294423924313,
+          -3.25123475509486e-05,
+          0.9999999864540869
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09732414217125543,
+        "bilateral_hold": true,
+        "tracking_mm": 0.25532292562758857,
+        "tracking_deg": 0.0020463232078424915,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 683.7537495371157,
+          "lift": 652.562080795735
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 6.990469958599543,
+        "target_error_deg": 5.586736834378396,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 53,
+      "placement_m_rad": [
+        0.06690021695179071,
+        0.05205364539815893,
+        -0.2896744331533614
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 36.59577066674,
+      "mug_position_m": [
+        0.06690997769029869,
+        0.052045997191570555,
+        0.04996150975382712
+      ],
+      "mug_rotation": [
+        [
+          0.9583369106927985,
+          0.2856402056162632,
+          0.00019631424985236864
+        ],
+        [
+          -0.28564017886325827,
+          0.9583369264716609,
+          -0.00015355721576907114
+        ],
+        [
+          -0.00023199730951224676,
+          9.108431033348205e-05,
+          0.9999999689404492
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u672b\u7aef\u8def\u70b9\u7684\u9006\u8fd0\u52a8\u5b66\u672a\u6536\u655b",
+        "ik_stage": "above_pregrasp",
+        "ik_failure": "solver",
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 247.60057292360065,
+          "lift": 142.28823133060027
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.7387387141171416,
+        "target_error_deg": 0.9104115192877654,
+        "stage": "ik",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 54,
+      "placement_m_rad": [
+        -0.012153239485490713,
+        -0.05466202515716183,
+        -1.5843707531160096
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 48.63769706941566,
+      "mug_position_m": [
+        -0.012155671679389416,
+        -0.05467845310740426,
+        0.049961039976927885
+      ],
+      "mug_rotation": [
+        [
+          -0.013573258413914824,
+          0.9999078779008367,
+          -4.866082955466296e-05
+        ],
+        [
+          -0.9999078243829059,
+          -0.013573273752700399,
+          -0.0003301173726381068
+        ],
+        [
+          -0.0003307474482933477,
+          4.417557580693076e-05,
+          0.9999999443273213
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09672804880737618,
+        "bilateral_hold": true,
+        "tracking_mm": 0.397560812736015,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 538.3978968071773,
+          "lift": 499.2996698518982
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.1280825367508631,
+        "target_error_deg": 1.217066589348383,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 55,
+      "placement_m_rad": [
+        -0.09686616908316016,
+        0.096624575170522,
+        -1.6545991716409896
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 48.83791705342594,
+      "mug_position_m": [
+        -0.09686994340152885,
+        0.0966073227139811,
+        0.04996089740034393
+      ],
+      "mug_rotation": [
+        [
+          -0.0837042112394159,
+          0.9964906417984781,
+          -7.63468630653113e-05
+        ],
+        [
+          -0.996490582562863,
+          -0.08370423283390721,
+          -0.00034679851791093814
+        ],
+        [
+          -0.0003519720332899892,
+          4.705043365206568e-05,
+          0.9999999369509698
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0965367828178634,
+        "bilateral_hold": true,
+        "tracking_mm": 0.38411287343045386,
+        "tracking_deg": 0.007792929418789389,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 573.5630229185294,
+          "lift": 536.1761644753101
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.7316884054741273,
+        "target_error_deg": 1.1890109774083444,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 56,
+      "placement_m_rad": [
+        -0.010613690439933349,
+        -0.07143279244914472,
+        1.5457533109819837
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 129.70395088997765,
+      "mug_position_m": [
+        -0.010617436255805145,
+        -0.0714216852238984,
+        0.04996166512300455
+      ],
+      "mug_rotation": [
+        [
+          0.025040251137447178,
+          -0.9996864409005077,
+          -7.551589919450858e-05
+        ],
+        [
+          0.9996864193145782,
+          0.02504023375097647,
+          0.00022300604326218213
+        ],
+        [
+          -0.0002210451819203296,
+          -8.107634619553229e-05,
+          0.9999999722828272
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09811161912724074,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37070392560333437,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 478.8503780792825,
+          "lift": 434.55147013209256
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2029912363392636,
+        "target_error_deg": 1.1371121208438146,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 57,
+      "placement_m_rad": [
+        -0.04657041020384339,
+        0.01901269654605503,
+        1.9890602030571243
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 158.55060773824445,
+      "mug_position_m": [
+        -0.04657946617760708,
+        0.019021364989181916,
+        0.04996143146884104
+      ],
+      "mug_rotation": [
+        [
+          -0.40617470291543895,
+          -0.9137954243865143,
+          -0.00018188410336983298
+        ],
+        [
+          0.9137954127787202,
+          -0.40617473241935237,
+          0.0001741511916510985
+        ],
+        [
+          -0.00023301528909980827,
+          -9.546905078546927e-05,
+          0.999999968294768
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 658.1636932648246,
+          "lift": 625.3950751125292
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 22.736977915322804,
+        "target_error_deg": 21.06824733238552,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 58,
+      "placement_m_rad": [
+        -0.07757453209458438,
+        0.0855874281821701,
+        -2.480110969082276
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 95.69726789939646,
+      "mug_position_m": [
+        -0.07758447817429458,
+        0.08557477875734518,
+        0.0499611839167093
+      ],
+      "mug_rotation": [
+        [
+          -0.7890827285774074,
+          0.6142869098977716,
+          -0.0001994720021401769
+        ],
+        [
+          -0.6142868621070058,
+          -0.7890827498910562,
+          -0.00025469019665157427
+        ],
+        [
+          -0.00031385276985739695,
+          -7.84386050428495e-05,
+          0.9999999476719101
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09710797587532351,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3416083996874598,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 674.7122527063558,
+          "lift": 642.9955135435367
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 5.08189981878848,
+        "target_error_deg": 4.076270647937659,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 59,
+      "placement_m_rad": [
+        0.06204468716045042,
+        0.05267110942822484,
+        -2.72339102150635
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 103.13793520610457,
+      "mug_position_m": [
+        0.06203686653474143,
+        0.05266360817076368,
+        0.049961686849448704
+      ],
+      "mug_rotation": [
+        [
+          -0.9138206464402845,
+          0.40611796509454834,
+          -0.00015673838917497826
+        ],
+        [
+          -0.4061179439140207,
+          -0.9138206568911209,
+          -0.0001505660233022196
+        ],
+        [
+          -0.0002043783447518107,
+          -7.393606840183951e-05,
+          0.9999999763814741
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09745827667929682,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3487673262235747,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 572.3433837927621,
+          "lift": 535.7395456932926
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.0541085146965528,
+        "target_error_deg": 2.291743561086929,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 60,
+      "placement_m_rad": [
+        -0.016297670453975108,
+        0.03055412176858638,
+        0.5933442086176752
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 80.90773717404464,
+      "mug_position_m": [
+        -0.016286058544004382,
+        0.03055822909664505,
+        0.049961645898005135
+      ],
+      "mug_rotation": [
+        [
+          0.8290753091021751,
+          -0.5591369039727125,
+          0.0002333515428091685
+        ],
+        [
+          0.5591369012965044,
+          0.829075339627008,
+          8.264928651879816e-05
+        ],
+        [
+          -0.0002396782757866721,
+          6.195297579143025e-05,
+          0.999999969358076
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.099291485636718,
+        "bilateral_hold": true,
+        "tracking_mm": 0.004672176768062008,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 0,
+          "height_mm": 100.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 354.0760425931507,
+          "lift": 288.83721947288365
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1653371130404233,
+        "target_error_deg": 2.4611524000632805,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 61,
+      "placement_m_rad": [
+        0.020183512539056536,
+        0.03596318437315679,
+        -2.2231590733754576
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 78.00594564188206,
+      "mug_position_m": [
+        0.02017881931090919,
+        0.03594605590638175,
+        0.04996088550701236
+      ],
+      "mug_rotation": [
+        [
+          -0.6070654113941878,
+          0.7946518592559038,
+          -9.41803518195368e-05
+        ],
+        [
+          -0.7946517960045842,
+          -0.6070654038763736,
+          -0.00034427184260709087
+        ],
+        [
+          -0.0003307498931317271,
+          -0.00013415494204197035,
+          0.9999999363034767
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09774308700754555,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3784662835426466,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 568.0601287154786,
+          "lift": 531.6270885653192
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2555637257634271,
+        "target_error_deg": 1.4227700210576586,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 62,
+      "placement_m_rad": [
+        -0.09973336292642662,
+        -0.020206223479053695,
+        2.0399252712426383
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 156.49083529241193,
+      "mug_position_m": [
+        -0.09973782060967813,
+        -0.02019910422867128,
+        0.04996185427628411
+      ],
+      "mug_rotation": [
+        [
+          -0.45210934924782,
+          -0.8919625150759237,
+          -8.956643171073909e-05
+        ],
+        [
+          0.8919625037072078,
+          -0.45210935786617534,
+          0.0001432138415098419
+        ],
+        [
+          -0.00016823520019391017,
+          -1.5141581988536434e-05,
+          0.9999999857338251
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 695.897202101828,
+          "lift": 664.7797439251261
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 20.203343466112337,
+        "target_error_deg": 16.67752278417309,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 63,
+      "placement_m_rad": [
+        -0.1100125982731458,
+        -0.0014422033813154544,
+        -1.1917023900816808
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 28.08249614214945,
+      "mug_position_m": [
+        -0.11001198125297876,
+        -0.001454044916123455,
+        0.049961603059334864
+      ],
+      "mug_rotation": [
+        [
+          0.37007910765131913,
+          0.9290002443103488,
+          1.2301092923623457e-05
+        ],
+        [
+          -0.9290002170518316,
+          0.37007909994008636,
+          -0.00023770819667767764
+        ],
+        [
+          -0.00022538335018558876,
+          7.65431193118582e-05,
+          0.9999999716717484
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09811419108250091,
+        "bilateral_hold": true,
+        "tracking_mm": 0.375791090099861,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 514.3745222283745,
+          "lift": 474.78978911204433
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.656423006900195,
+        "target_error_deg": 2.2699469303711433,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 64,
+      "placement_m_rad": [
+        -0.04083330904013152,
+        -0.08531419467214874,
+        -2.2376186382299834
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 89.68077338994864,
+      "mug_position_m": [
+        -0.04083925567614887,
+        -0.08533011212119317,
+        0.049961087839997635
+      ],
+      "mug_rotation": [
+        [
+          -0.618491662938041,
+          0.7857913518235125,
+          -0.00011948017344928431
+        ],
+        [
+          -0.7857912936105211,
+          -0.6184916657481052,
+          -0.00031982188178103586
+        ],
+        [
+          -0.0003252107603279804,
+          -0.00010392068745120395,
+          0.9999999417192235
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0962720223793713,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3291405428756113,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 660.031957597198,
+          "lift": 628.2433937380042
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.5587572506096667,
+        "target_error_deg": 2.009384709662048,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 65,
+      "placement_m_rad": [
+        -0.0951832877465876,
+        0.021034697322650897,
+        2.6450354874895954
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 166.27879231438814,
+      "mug_position_m": [
+        -0.09519227046213445,
+        0.021037720574477153,
+        0.04996181964383341
+      ],
+      "mug_rotation": [
+        [
+          -0.8792278511208038,
+          -0.47640146231593433,
+          -0.00018032397327652993
+        ],
+        [
+          0.4764014595429937,
+          -0.8792278690133503,
+          6.079104034690485e-05
+        ],
+        [
+          -0.00018750680327291595,
+          -3.245742828792339e-05,
+          0.999999981893858
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 703.9064403951709,
+          "lift": 673.8704866256321
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 18.378551057533162,
+        "target_error_deg": 16.08184590557074,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 66,
+      "placement_m_rad": [
+        -0.07905768755114734,
+        0.10202882841043132,
+        -2.1015261654273685
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 73.29006052052296,
+      "mug_position_m": [
+        -0.0790608585998142,
+        0.10201075179464342,
+        0.04996086348355861
+      ],
+      "mug_rotation": [
+        [
+          -0.5061625422364991,
+          0.8624381002542347,
+          -6.376950983685942e-05
+        ],
+        [
+          -0.862438033424114,
+          -0.5061625298644132,
+          -0.0003631319365806818
+        ],
+        [
+          -0.00034545655395352287,
+          -0.00012880653353082035,
+          0.9999999320343206
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09631531189900006,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37494909039624336,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 627.5661530903311,
+          "lift": 593.4589411835888
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.331070061678532,
+        "target_error_deg": 2.150335462899869,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 67,
+      "placement_m_rad": [
+        0.019454673528094796,
+        -0.0367512469116391,
+        -1.3526436155851145
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 32.33410420544723,
+      "mug_position_m": [
+        0.01945558038222638,
+        -0.0367690655353728,
+        0.04996086268299825
+      ],
+      "mug_rotation": [
+        [
+          0.21642714811678382,
+          0.9762987704775625,
+          1.7945349317955155e-05
+        ],
+        [
+          -0.9762987066633033,
+          0.2164271405516855,
+          -0.00035805053032903075
+        ],
+        [
+          -0.0003534481531681581,
+          5.997183383107333e-05,
+          0.9999999357388889
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09670270066700999,
+        "bilateral_hold": true,
+        "tracking_mm": 0.410600690023011,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 472.0151573588202,
+          "lift": 425.7770945331348
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.294434483633433,
+        "target_error_deg": 1.4814922706022682,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 68,
+      "placement_m_rad": [
+        0.021819717955540024,
+        -0.1145270709528726,
+        -2.1764112259330792
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 84.62637673532406,
+      "mug_position_m": [
+        0.021814448090160775,
+        -0.11454400015354388,
+        0.04996094092644001
+      ],
+      "mug_rotation": [
+        [
+          -0.5692671972573591,
+          0.8221525691145171,
+          -0.00010594881332912158
+        ],
+        [
+          -0.8221525055833652,
+          -0.5692671971276599,
+          -0.0003403489584025126
+        ],
+        [
+          -0.0003401319545489462,
+          -0.00010664341529713826,
+          0.9999999364687161
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09743053947929625,
+        "bilateral_hold": true,
+        "tracking_mm": 0.34076886981231663,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 613.7007047027923,
+          "lift": 579.3921864222797
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.8108192966953935,
+        "target_error_deg": 1.9154286239673624,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 69,
+      "placement_m_rad": [
+        0.11005421117794686,
+        -0.004247175133703943,
+        -2.4159471824424
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 85.15639188144768,
+      "mug_position_m": [
+        0.11004600016670828,
+        -0.0042619863424604556,
+        0.049961111219053944
+      ],
+      "mug_rotation": [
+        [
+          -0.7480708331953504,
+          0.6636188675762352,
+          -0.00016467923246710415
+        ],
+        [
+          -0.6636188102799362,
+          -0.7480708426481071,
+          -0.0002983662065817798
+        ],
+        [
+          -0.0003211931763331279,
+          -0.00011391482042733533,
+          0.999999941929177
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09639870277919119,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37896817172304387,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 520.1941556512346,
+          "lift": 477.8512364449311
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.385481306266334,
+        "target_error_deg": 1.2262012043476416,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 70,
+      "placement_m_rad": [
+        0.0678564545400687,
+        -0.10014480001861474,
+        -3.008715748068679
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 128.25476279252896,
+      "mug_position_m": [
+        0.06784658936508989,
+        -0.10014967210342102,
+        0.04996162403183108
+      ],
+      "mug_rotation": [
+        [
+          -0.9911848182231174,
+          0.13248628928362582,
+          -0.0001981813814188377
+        ],
+        [
+          -0.13248627209227937,
+          -0.9911848355329929,
+          -9.755266924323484e-05
+        ],
+        [
+          -0.00020935877110508117,
+          -7.043641230875573e-05,
+          0.9999999756038076
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09625713258719981,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2846764386553023,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 600.1200802661242,
+          "lift": 564.6951434884667
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.2069776195795205,
+        "target_error_deg": 0.8507554983905272,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 71,
+      "placement_m_rad": [
+        -0.0032020005988415146,
+        -0.0022303213549149797,
+        -2.7935330326437127
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 114.20789901879968,
+      "mug_position_m": [
+        -0.003210681679635611,
+        -0.0022395978605856785,
+        0.04996138294599258
+      ],
+      "mug_rotation": [
+        [
+          -0.9400362269412965,
+          0.3410745690943487,
+          -0.00017422708557409078
+        ],
+        [
+          -0.34107453784112923,
+          -0.9400362359668895,
+          -0.00018629456308402533
+        ],
+        [
+          -0.00022732011155505316,
+          -0.00011569921548959454,
+          0.9999999674696295
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09758827102166123,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2964996453291022,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 644.5596717176157,
+          "lift": 611.5268546417898
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9925476715158121,
+        "target_error_deg": 1.2865481109291919,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 72,
+      "placement_m_rad": [
+        0.10507834919399589,
+        0.0172147325702581,
+        -2.0442879293814125
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 63.06793015437,
+      "mug_position_m": [
+        0.10507654905446451,
+        0.01719716324467983,
+        0.049960898259614285
+      ],
+      "mug_rotation": [
+        [
+          -0.4559961649629085,
+          0.8899817392798696,
+          -3.5881710937383946e-05
+        ],
+        [
+          -0.8899816785959781,
+          -0.45599614810639133,
+          -0.0003530943474671519
+        ],
+        [
+          -0.0003306094434636207,
+          -0.0001290756029841534,
+          0.9999999370184398
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09815137333694712,
+        "bilateral_hold": true,
+        "tracking_mm": 0.41814760514138205,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 480.9406221262593,
+          "lift": 435.92536913277206
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8561628273341728,
+        "target_error_deg": 1.8701855075089777,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 73,
+      "placement_m_rad": [
+        -0.006362543746331092,
+        -0.05592584085794554,
+        -2.806184078837874
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 118.38596057921843,
+      "mug_position_m": [
+        -0.006371859317757833,
+        -0.05593542073313774,
+        0.049961330771359794
+      ],
+      "mug_rotation": [
+        [
+          -0.9442758186884693,
+          0.329155196401583,
+          -0.00018687443921643112
+        ],
+        [
+          -0.329155162108807,
+          -0.944275829535284,
+          -0.00019238652751933546
+        ],
+        [
+          -0.0002397860413606819,
+          -0.00012015525944367546,
+          0.9999999640326832
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09658803262045358,
+        "bilateral_hold": true,
+        "tracking_mm": 0.27639152488967333,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 658.5077483012681,
+          "lift": 625.3687283236119
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.147542413704857,
+        "target_error_deg": 1.7902842269486072,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 74,
+      "placement_m_rad": [
+        -0.04042344063778748,
+        0.004961376593169073,
+        0.5726734862287324
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 76.94866974757733,
+      "mug_position_m": [
+        -0.040412276291903075,
+        0.004964768234657148,
+        0.049961681569212796
+      ],
+      "mug_rotation": [
+        [
+          0.8404552204292567,
+          -0.541880957579434,
+          0.0002242008145616144
+        ],
+        [
+          0.5418809571260018,
+          0.8404552478724486,
+          6.802844428482229e-05
+        ],
+        [
+          -0.00022529406970728518,
+          6.43152908462171e-05,
+          0.9999999725530623
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09887693122250868,
+        "bilateral_hold": true,
+        "tracking_mm": 0.013226006979495768,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 0,
+          "height_mm": 100.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 361.22608139502427,
+          "lift": 297.55116910652134
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4069101866415077,
+        "target_error_deg": 2.11710784433084,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 75,
+      "placement_m_rad": [
+        -0.014661249526788794,
+        -0.11481310082872069,
+        1.1354628595805698
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 102.96568845765258,
+      "mug_position_m": [
+        -0.014660852745771297,
+        -0.11479987643835321,
+        0.04996139195034879
+      ],
+      "mug_rotation": [
+        [
+          0.42171261283142414,
+          -0.9067295473951267,
+          7.714986324989687e-06
+        ],
+        [
+          0.9067295145953731,
+          0.4217125998357314,
+          0.00026552104711864146
+        ],
+        [
+          -0.00024400928581857454,
+          -0.00010497816873657019,
+          0.9999999647195252
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09906457646472958,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3452081484392617,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 392.1771957171302,
+          "lift": 334.9771417911941
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9891678108715023,
+        "target_error_deg": 1.6298949381476913,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 76,
+      "placement_m_rad": [
+        0.07831006180664588,
+        0.095078585241544,
+        -0.6683395507644048
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 17.68683258332353,
+      "mug_position_m": [
+        0.07831685907345631,
+        0.09506840369164231,
+        0.049961534030284784
+      ],
+      "mug_rotation": [
+        [
+          0.7848517848098391,
+          0.6196835137415408,
+          0.00013666654876383978
+        ],
+        [
+          -0.6196834846180774,
+          0.7848517930415013,
+          -0.00020457550036119364
+        ],
+        [
+          -0.00023403505073535201,
+          7.587144341814615e-05,
+          0.9999999697355582
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 265.0098597438245,
+          "lift": 169.52734703997206
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4431033388722811,
+        "target_error_deg": 0.198962196906548,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 77,
+      "placement_m_rad": [
+        -0.08634021864033342,
+        0.012968674449371859,
+        -1.143595665406757
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 23.354735218598115,
+      "mug_position_m": [
+        -0.08633833024937367,
+        0.01295647663114019,
+        0.0499616080224774
+      ],
+      "mug_rotation": [
+        [
+          0.4143247868923432,
+          0.9101290949703411,
+          3.8145531159846326e-05
+        ],
+        [
+          -0.9101290644370772,
+          0.414324783262364,
+          -0.0002450336403004962
+        ],
+        [
+          -0.00023881688421420987,
+          6.68061542119919e-05,
+          0.9999999692517159
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09604811435925834,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3813007801139119,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 482.1074596476002,
+          "lift": 436.65485175611366
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.111741377968592,
+        "target_error_deg": 1.5683006782880646,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 78,
+      "placement_m_rad": [
+        -0.09394182212749355,
+        0.04133762232955482,
+        0.02843918595488848
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 44.95525774486695,
+      "mug_position_m": [
+        -0.09393095228371132,
+        0.04133324111669503,
+        0.049961535559382944
+      ],
+      "mug_rotation": [
+        [
+          0.9995956022504435,
+          -0.028435616934717575,
+          0.0002182913486011668
+        ],
+        [
+          0.028435636729622234,
+          0.9995956216384914,
+          -8.811887718010119e-05
+        ],
+        [
+          -0.00021569736166707744,
+          9.429049559451833e-05,
+          0.9999999722919739
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09735163260655459,
+        "bilateral_hold": true,
+        "tracking_mm": 0.4015433361931665,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 355.8534824123287,
+          "lift": 290.8831998436998
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.8220683338031538,
+        "target_error_deg": 1.8723879729068795,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 79,
+      "placement_m_rad": [
+        -0.05250389187863801,
+        0.038261432326056416,
+        2.3562255431682217
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 179.6903441080556,
+      "mug_position_m": [
+        -0.052512194498579905,
+        0.03826626502681645,
+        0.04996175108310787
+      ],
+      "mug_rotation": [
+        [
+          -0.707128575795741,
+          -0.7070849662086465,
+          -0.00016689758944286087
+        ],
+        [
+          0.7070849612536794,
+          -0.7071285937721261,
+          9.715317346640133e-05
+        ],
+        [
+          -0.0001867136061042409,
+          -4.9310990377204793e-05,
+          0.9999999813532281
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0964941541866825,
+        "bilateral_hold": true,
+        "tracking_mm": 0.27320870809537234,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 662.2180896365609,
+          "lift": 630.3552384598504
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 4.648016515954147,
+        "target_error_deg": 4.306605627890209,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 80,
+      "placement_m_rad": [
+        0.05447870742885183,
+        0.06447539806023769,
+        2.2062250785353505
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 179.39706168024188,
+      "mug_position_m": [
+        0.05447226392579117,
+        0.064482749460609,
+        0.049961834538876565
+      ],
+      "mug_rotation": [
+        [
+          -0.5935226086844715,
+          -0.8048173061185103,
+          -0.00012943154415098615
+        ],
+        [
+          0.8048172926906559,
+          -0.5935226225714703,
+          0.00014792554796010262
+        ],
+        [
+          -0.00019587359054332258,
+          -1.6371587836007772e-05,
+          0.999999980682754
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09761681588094032,
+        "bilateral_hold": true,
+        "tracking_mm": 0.30554895152640665,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 569.0065115415002,
+          "lift": 531.2141221451757
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.4500644353799064,
+        "target_error_deg": 1.9270754033445119,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 81,
+      "placement_m_rad": [
+        -0.09414217297058482,
+        0.09984284283302589,
+        -2.8684307827222972
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 118.09570108970094,
+      "mug_position_m": [
+        -0.09415113257454662,
+        0.09983465780423924,
+        0.049961496380683944
+      ],
+      "mug_rotation": [
+        [
+          -0.9629226629009089,
+          0.26977752477841577,
+          -0.00017998959398627198
+        ],
+        [
+          -0.26977749699561104,
+          -0.9629226734616353,
+          -0.00016446361331998123
+        ],
+        [
+          -0.00021768464755411428,
+          -0.00010980859833750896,
+          0.9999999702777327
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09714717664934544,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3631007796756105,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 730.9918516047464,
+          "lift": 702.0712764040767
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.013258946470834,
+        "target_error_deg": 2.288650059720295,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 82,
+      "placement_m_rad": [
+        -0.0647486421852286,
+        -0.11102098651771684,
+        -2.0012045131364506
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 79.13293291979326,
+      "mug_position_m": [
+        -0.06475034892898132,
+        -0.111037131021489,
+        0.049961211889150654
+      ],
+      "mug_rotation": [
+        [
+          -0.4172413247565695,
+          0.9087957282816952,
+          -3.423926710220175e-05
+        ],
+        [
+          -0.908795676435292,
+          -0.417241313166017,
+          -0.00032416048331313993
+        ],
+        [
+          -0.00030888169928027583,
+          -0.00010413665158451023,
+          0.999999946873826
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09665281022802641,
+        "bilateral_hold": true,
+        "tracking_mm": 0.34380396840938926,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 667.02768063962,
+          "lift": 635.5926120489256
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9794636112885236,
+        "target_error_deg": 1.148258366210065,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 83,
+      "placement_m_rad": [
+        0.013164592653956003,
+        -0.030978651873014698,
+        -1.654080757916527
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 49.639396355438755,
+      "mug_position_m": [
+        0.013159224666851986,
+        -0.030996571857108503,
+        0.04996068344713668
+      ],
+      "mug_rotation": [
+        [
+          -0.08318739830419858,
+          0.9965339156431805,
+          -0.0001083339669600433
+        ],
+        [
+          -0.996533853671151,
+          -0.08318743226687758,
+          -0.00036000023348218234
+        ],
+        [
+          -0.00036776446684314923,
+          7.801098276588833e-05,
+          0.9999999293317889
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09654988225369553,
+        "bilateral_hold": true,
+        "tracking_mm": 0.4037944026419758,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 519.8024076192578,
+          "lift": 478.26447927290076
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.0812891364591015,
+        "target_error_deg": 0.3674030686272263,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 84,
+      "placement_m_rad": [
+        0.07914953835177915,
+        0.07398035329543243,
+        -1.574644301327705
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 35.150155012450355,
+      "mug_position_m": [
+        0.0791548193432095,
+        0.07396369666626061,
+        0.04996092312681694
+      ],
+      "mug_rotation": [
+        [
+          -0.0038475544148582896,
+          0.9999925924311439,
+          0.00010680760863696744
+        ],
+        [
+          -0.9999925421965445,
+          -0.0038475184522339667,
+          -0.0003348925978240635
+        ],
+        [
+          -0.00033447917283901593,
+          -0.00010809532958007599,
+          0.9999999382195396
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09708172749564589,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3355703657281724,
+        "tracking_deg": 0.06399768602279517,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 411.1599776455456,
+          "lift": 357.72767253889083
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.8469968934931479,
+        "target_error_deg": 0.435712861383112,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 85,
+      "placement_m_rad": [
+        -0.04388666572254832,
+        0.1086958548167388,
+        0.4475679508216297
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 74.92687387197564,
+      "mug_position_m": [
+        -0.04387472245355173,
+        0.1086976706055238,
+        0.04996161646840658
+      ],
+      "mug_rotation": [
+        [
+          0.9015022584026684,
+          -0.43277433000164167,
+          0.00023955483596495904
+        ],
+        [
+          0.43277433425245415,
+          0.9015022874520751,
+          3.648317288422225e-05
+        ],
+        [
+          -0.0002317482132939205,
+          7.078352190286964e-05,
+          0.9999999706412293
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09855356503312698,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3272073275919284,
+        "tracking_deg": 0.09479905443646454,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 387.5846978232008,
+          "lift": 329.8844278133382
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.6857451002023179,
+        "target_error_deg": 0.8416551102999851,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 86,
+      "placement_m_rad": [
+        -0.05017971884637153,
+        0.00361371101561149,
+        -0.5261386964805612
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 13.382356837545256,
+      "mug_position_m": [
+        -0.050171477583848365,
+        0.0036045156855293243,
+        0.049961589887984964
+      ],
+      "mug_rotation": [
+        [
+          0.8647526375646877,
+          0.5021980172955905,
+          0.00016507359514585833
+        ],
+        [
+          -0.5021979891807217,
+          0.8647526498997187,
+          -0.00018480869147491472
+        ],
+        [
+          -0.00023555838726854923,
+          7.691417584872861e-05,
+          0.9999999692982264
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09664725150050718,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3687082014610526,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 351.2639435284728,
+          "lift": 287.81852926915303
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 0.9758982527223785,
+        "target_error_deg": 1.539747384588301,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 87,
+      "placement_m_rad": [
+        -0.05856837826377534,
+        0.1046504568117512,
+        -2.8321198909426735
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 113.96115792472001,
+      "mug_position_m": [
+        -0.058577686797922135,
+        0.1046426132315055,
+        0.04996153675874862
+      ],
+      "mug_rotation": [
+        [
+          -0.9524942349341086,
+          0.30455655884327515,
+          -0.0001867694541492422
+        ],
+        [
+          -0.3045565322999755,
+          -0.9524942486675898,
+          -0.00015776113827346833
+        ],
+        [
+          -0.00022594402029570406,
+          -9.33847174068689e-05,
+          0.9999999701142962
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09734303889539783,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2938526831419474,
+        "tracking_deg": 0.010979380127729522,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 695.3096819938504,
+          "lift": 664.9135115990338
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1818619037548466,
+        "target_error_deg": 1.4545782521523025,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 88,
+      "placement_m_rad": [
+        -0.08049412378031565,
+        -0.10922145134584103,
+        -0.7941057882660534
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 10.615055165504641,
+      "mug_position_m": [
+        -0.08048926119545864,
+        -0.10923200389142808,
+        0.04996157937703297
+      ],
+      "mug_rotation": [
+        [
+          0.7009227940917168,
+          0.713237146516879,
+          9.772984076256925e-05
+        ],
+        [
+          -0.7132371193901288,
+          0.7009227964714316,
+          -0.00021192154195303663
+        ],
+        [
+          -0.00021965138915404855,
+          7.88360892099965e-05,
+          0.9999999727690693
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09583479915166504,
+        "bilateral_hold": true,
+        "tracking_mm": 0.37936947137647237,
+        "tracking_deg": 0.011352988361788075,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 471.9272715527964,
+          "lift": 425.6363324895649
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.9586849401596012,
+        "target_error_deg": 0.3524991592944397,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 89,
+      "placement_m_rad": [
+        -0.015576705599270893,
+        0.11817013537340088,
+        0.1492441783848486
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 59.833019346288765,
+      "mug_position_m": [
+        -0.015565959866644196,
+        0.11816844302904538,
+        0.04996168770112693
+      ],
+      "mug_rotation": [
+        [
+          0.9888837269380216,
+          -0.148690712722331,
+          0.0002157482155049765
+        ],
+        [
+          0.14869072334572256,
+          0.988883748292286,
+          -3.397533663404917e-05
+        ],
+        [
+          -0.00020829808701683527,
+          6.567741573863627e-05,
+          0.9999999761491912
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09756675177027527,
+        "bilateral_hold": true,
+        "tracking_mm": 0.004333353176317513,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 0,
+          "height_mm": 100.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 332.320685961877,
+          "lift": 263.4376675273782
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.0341550170576626,
+        "target_error_deg": 3.211543950960618,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 90,
+      "placement_m_rad": [
+        0.09400254390117935,
+        0.0596659246696678,
+        -2.5027692471121754
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 87.99275445165155,
+      "mug_position_m": [
+        0.09399631661611008,
+        0.059656052034575434,
+        0.04996163088443479
+      ],
+      "mug_rotation": [
+        [
+          -0.8027977619425022,
+          0.5962514048514518,
+          -0.0001250311209844518
+        ],
+        [
+          -0.5962513778657852,
+          -0.8027977672093252,
+          -0.00019838567562004996
+        ],
+        [
+          -0.00021866244254885596,
+          -8.471359822614417e-05,
+          0.9999999725051716
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09691837855134544,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3850194469836325,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 526.6717219624248,
+          "lift": 485.09203774338954
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.6098913930232652,
+        "target_error_deg": 1.8066235597564673,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 91,
+      "placement_m_rad": [
+        0.09379019781084597,
+        0.09442719352748716,
+        2.095181885717632
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 177.03251429104475,
+      "mug_position_m": [
+        0.09378445769165426,
+        0.09443470472455433,
+        0.04996182374415443
+      ],
+      "mug_rotation": [
+        [
+          -0.5006809723601067,
+          -0.8656318793898786,
+          -0.00011532773039601507
+        ],
+        [
+          0.8656318665472066,
+          -0.5006809850577683,
+          0.0001510615192499911
+        ],
+        [
+          -0.0001885060684710136,
+          -2.4197730183075027e-05,
+          0.9999999819399662
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09711205984417406,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3129879014719474,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 542.2367318855056,
+          "lift": 503.4510314954128
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.5715504897226762,
+        "target_error_deg": 0.803020937378239,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 92,
+      "placement_m_rad": [
+        0.004526006492747772,
+        -0.04417702756060968,
+        -2.8151066176826225
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 117.50355036661193,
+      "mug_position_m": [
+        0.004517123071528461,
+        -0.04418498196938632,
+        0.04996153361980258
+      ],
+      "mug_rotation": [
+        [
+          -0.947175075605639,
+          0.32071692225048654,
+          -0.000178699819660197
+        ],
+        [
+          -0.320716896359729,
+          -0.9471750878496868,
+          -0.00015920527285606518
+        ],
+        [
+          -0.00022031984250181662,
+          -9.348321481279833e-05,
+          0.9999999713600264
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09673786903773843,
+        "bilateral_hold": true,
+        "tracking_mm": 0.2806067079507196,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 646.1673950872445,
+          "lift": 613.9056496624339
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 1.468941122201182,
+        "target_error_deg": 1.0931931471461986,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 93,
+      "placement_m_rad": [
+        0.06528298370663713,
+        0.038798703160262654,
+        2.6693601892890024
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 154.64333243129704,
+      "mug_position_m": [
+        0.06527116592109221,
+        0.038800425794317785,
+        0.04996159368792006
+      ],
+      "mug_rotation": [
+        [
+          -0.8905551356506255,
+          -0.4548752511210538,
+          -0.000237242178764231
+        ],
+        [
+          0.4548752562953959,
+          -0.890555163928384,
+          3.47948901126889e-05
+        ],
+        [
+          -0.00022710458177784584,
+          -7.692882878520352e-05,
+          0.9999999712527303
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 542.4188688564295,
+          "lift": 502.5556849700963
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 35.09866596289618,
+        "target_error_deg": 31.711435125320826,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 94,
+      "placement_m_rad": [
+        -0.030322145070309586,
+        -0.09732799966523634,
+        -2.518846418666709
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 106.04535154182089,
+      "mug_position_m": [
+        -0.03033269338553969,
+        -0.09734099704857684,
+        0.04996110831346455
+      ],
+      "mug_rotation": [
+        [
+          -0.8122794104968146,
+          0.58326847542895,
+          -0.00021178700475565942
+        ],
+        [
+          -0.5832684238851275,
+          -0.8122794333266143,
+          -0.000260563146475536
+        ],
+        [
+          -0.00032400849740662417,
+          -8.812140655315809e-05,
+          0.999999943626554
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0964387526020775,
+        "bilateral_hold": true,
+        "tracking_mm": 0.280292311889102,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 680.3032448006169,
+          "lift": 649.7783235480673
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.1878291905626512,
+        "target_error_deg": 1.2771952339349084,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 95,
+      "placement_m_rad": [
+        0.05922950672376623,
+        -0.05700947617851247,
+        2.158745087793938
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 170.1603624628214,
+      "mug_position_m": [
+        0.05922015891622523,
+        -0.05700293846023603,
+        0.049961591619427044
+      ],
+      "mug_rotation": [
+        [
+          -0.554655368909428,
+          -0.8320801562835841,
+          -0.000187773886329262
+        ],
+        [
+          0.8320801501462279,
+          -0.5546553944054449,
+          0.00013110900452078378
+        ],
+        [
+          -0.00021324299995283894,
+          -8.352261026056989e-05,
+          0.9999999737756978
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.0966053387668378,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3234508146067672,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 543.7643896782157,
+          "lift": 504.2033771495501
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 11.73070945644242,
+        "target_error_deg": 10.891113678771639,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 96,
+      "placement_m_rad": [
+        0.10483515612810701,
+        -0.062167061998635656,
+        2.529944317815671
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 165.63754904115922,
+      "mug_position_m": [
+        0.1048263010508958,
+        -0.06216414855328181,
+        0.049961768897256745
+      ],
+      "mug_rotation": [
+        [
+          -0.8187026104478108,
+          -0.5742177322831356,
+          -0.00017770073512093175
+        ],
+        [
+          0.5742177317845533,
+          -0.818702627964007,
+          5.889846768946998e-05
+        ],
+        [
+          -0.0001793046033862419,
+          -5.381858380884408e-05,
+          0.9999999824767084
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 486.677053545329,
+          "lift": 442.7737829666338
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 20.84648284498797,
+        "target_error_deg": 18.190490418095205,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 97,
+      "placement_m_rad": [
+        -0.09053809622124336,
+        0.07946704130997748,
+        3.013231454015794
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 141.9104175057365,
+      "mug_position_m": [
+        -0.09054971301919716,
+        0.07946455932306985,
+        0.04996155465430001
+      ],
+      "mug_rotation": [
+        [
+          -0.9917729651811015,
+          -0.12800910543517188,
+          -0.0002333700355846892
+        ],
+        [
+          0.12800912029891762,
+          -0.9917729894666522,
+          -4.984654309456398e-05
+        ],
+        [
+          -0.00022506928645319523,
+          -7.930994680824641e-05,
+          0.9999999715268744
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09784902943784406,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3891897561976281,
+        "tracking_deg": 0.0,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 742.1539676469225,
+          "lift": 713.3044861066365
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 3.5777155586787632,
+        "target_error_deg": 2.7774605355539466,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 98,
+      "placement_m_rad": [
+        -0.08321176401012143,
+        -0.07697560604214262,
+        1.8976845733230236
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 145.63942323310548,
+      "mug_position_m": [
+        -0.08322024851791952,
+        -0.07696709247217516,
+        0.04996153998234119
+      ],
+      "mug_rotation": [
+        [
+          -0.3210978077847169,
+          -0.9470460225409907,
+          -0.0001703676610300952
+        ],
+        [
+          0.9470460130651368,
+          -0.3210978353496294,
+          0.00017108831810735837
+        ],
+        [
+          -0.0002167331983371443,
+          -0.00010640993025193721,
+          0.9999999708518241
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09583333472045363,
+        "bilateral_hold": true,
+        "tracking_mm": 0.3415943117698727,
+        "tracking_deg": 0.0034214017770578995,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 601.2546787807046,
+          "lift": 565.8814926504782
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 2.274689941494928,
+        "target_error_deg": 2.087716910326388,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    },
+    {
+      "trial": 99,
+      "placement_m_rad": [
+        0.023851869965002437,
+        0.08989488980099147,
+        1.756009177861098
+      ],
+      "handle_observed": false,
+      "handle_angle_deg": 152.8982373568236,
+      "mug_position_m": [
+        0.02384452114726071,
+        0.08990516316803739,
+        0.0499614498039366
+      ],
+      "mug_rotation": [
+        [
+          -0.18415572020414583,
+          -0.9828970693371156,
+          -0.00014766380938316273
+        ],
+        [
+          0.9828970535341716,
+          -0.18415574823180947,
+          0.00020626930252604886
+        ],
+        [
+          -0.00022993463225078005,
+          -0.0001071526511936509,
+          0.999999967824186
+        ]
+      ],
+      "reflow_one": {
+        "success": false,
+        "reason": "\u5907\u9009\u8def\u7ebf\u7684\u91c7\u6837\u78b0\u649e\u68c0\u67e5\u672a\u901a\u8fc7",
+        "planning_collision": true,
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 587.9512726645642,
+          "lift": 552.0633126110903
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 17.989693218743245,
+        "target_error_deg": 14.40731496979954,
+        "stage": "planning_collision",
+        "success_without_recorded_collision": false
+      }
+    },
+    {
+      "trial": 100,
+      "placement_m_rad": [
+        -0.07285568022850242,
+        -0.045522318503977255,
+        0.895248826254039
+      ],
+      "handle_observed": true,
+      "handle_angle_deg": 90.71676873567708,
+      "mug_position_m": [
+        -0.07285178578373282,
+        -0.04551404979689105,
+        0.04996176567574961
+      ],
+      "mug_rotation": [
+        [
+          0.6253246417806195,
+          -0.7803647136426273,
+          7.799615874755548e-05
+        ],
+        [
+          0.7803646972153564,
+          0.6253246451819772,
+          0.0001657347875931571
+        ],
+        [
+          -0.00017810650035512794,
+          -4.2772597877281e-05,
+          0.9999999832242898
+        ]
+      ],
+      "reflow_one": {
+        "success": true,
+        "min_lift_m": 0.09976775681197983,
+        "bilateral_hold": true,
+        "tracking_mm": 0.33546884482914874,
+        "tracking_deg": 0.09901494568633996,
+        "bilateral_at_close": true,
+        "pregrasp": {
+          "setback_mm": 80.0,
+          "height_mm": 120.0
+        },
+        "wrist_reach_mm": {
+          "limit": 1201.7313795989667,
+          "grasp": 411.74236881821025,
+          "lift": 357.7113336753103
+        },
+        "contact_penetration_mm": {},
+        "target_error_mm": 4.172303051343675,
+        "target_error_deg": 2.4723806639154313,
+        "stage": "success",
+        "success_without_recorded_collision": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "trajectory": {
+    "trial": 1,
+    "base_timed_chord_max_mm": 3.931657411158085
+  },
+  "video": {
+    "path": "results/demo_ur5e_reflow.gif",
+    "frames": 474,
+    "fps": 24,
+    "clips": [
+      {
+        "trial": 66,
+        "yaw_deg": -120.40857981529987,
+        "lift_mm": 96.31531189900005
+      },
+      {
+        "trial": 3,
+        "yaw_deg": 0.26682703284322856,
+        "lift_mm": 96.94925302456548
+      },
+      {
+        "trial": 91,
+        "yaw_deg": 120.04507936388148,
+        "lift_mm": 97.11205984417407
+      }
+    ]
+  }
+}

@@ -180,7 +180,8 @@ class ArmController:
                 self.env.on_step()
         mujoco.mj_forward(self.model, self.data)
 
-    def grasp(self, rotation, position):
+    def plan_grasp(self, rotation, position):
+        """只规划关节轨迹，返回轨迹和诊断，不推进物理状态。"""
         # 策略保持同一抓取目标。先试原路径，后试后撤更短、高度适中的预抓取。
         home = self.data.qpos[self.qpos]
         self.kinematics.qpos[:] = self.data.qpos
@@ -193,7 +194,7 @@ class ArmController:
         # 末端夹持点或抬升终点越界时，更换接近路线也无法完成同一任务。
         for stage in ("grasp", "lift"):
             if reach_mm[stage] > reach_mm["limit"] + 0.2:
-                return {
+                return None, {
                     "success": False, "reason": "必经终点的腕部距离超出连杆长度上界",
                     "ik_stage": stage, "ik_failure": "reach_bound", "wrist_reach_mm": reach_mm,
                 }
@@ -235,13 +236,20 @@ class ArmController:
                 break
         if selected is None:
             if collision_rejected:
-                return {
+                return None, {
                     "success": False, "reason": "备选路线的采样碰撞检查未通过",
                     "planning_collision": True, "wrist_reach_mm": reach_mm,
                 }
             failure["wrist_reach_mm"] = reach_mm
-            return failure
+            return None, failure
+        return (move_above, descend, approach, lift), {"pregrasp": selected, "wrist_reach_mm": reach_mm}
 
+    def grasp(self, rotation, position):
+        # 计时与执行调用同一规划器，规划失败时保持机器人静止。
+        plan, diagnostics = self.plan_grasp(rotation, position)
+        if plan is None:
+            return diagnostics
+        move_above, descend, approach, lift = plan
         initial_z = float(self.data.body("mug").xpos[2])
         self._drive(move_above, 1.0)
         self._drive(descend, 0.8)
@@ -263,6 +271,5 @@ class ArmController:
         result["tracking_mm"] = tracking_mm
         result["tracking_deg"] = tracking_deg
         result["bilateral_at_close"] = bilateral_at_close
-        result["pregrasp"] = selected
-        result["wrist_reach_mm"] = reach_mm
+        result.update(diagnostics)
         return result

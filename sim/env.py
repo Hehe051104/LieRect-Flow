@@ -42,8 +42,8 @@ class MugGraspEnv:
         # 与合成数据共用杯体坐标约定，夹爪局部 +X 朝向杯柄。
         return rotation @ np.diag([-1.0, -1.0, 1.0]), mug.xpos + rotation @ [0.065, 0, 0]
 
-    def points_world(self):
-        """反投影单视角可见杯面，返回 (N, 3) 米制世界坐标。"""
+    def capture_depth(self):
+        """采集可供计时或回放的深度图和分割图。"""
         if self.renderer is None:
             self.renderer = mujoco.Renderer(self.model, height=240, width=320)
         renderer = self.renderer
@@ -56,6 +56,11 @@ class MugGraspEnv:
         renderer.enable_segmentation_rendering()
         segmentation = renderer.render()
         renderer.disable_segmentation_rendering()
+        return depth, segmentation
+
+    def points_world(self, frame=None):
+        """从当前相机或预采集帧反投影可见杯面。"""
+        depth, segmentation = self.capture_depth() if frame is None else frame
         mug_mask = (
             (segmentation[..., 1] == mujoco.mjtObj.mjOBJ_GEOM)
             & np.isin(segmentation[..., 0], tuple(self.mug_geoms))

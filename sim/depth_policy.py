@@ -22,9 +22,9 @@ WEIGHTS = ROOT / "checkpoints" / "lierect_flow_depth.pt"
 RESULTS = ROOT / "sim" / "phase2_results.json"
 
 
-def observe(env, rng):
+def observe(env, rng, frame=None):
     """从当前深度和已标定相机求观测起点，再抽取 512 点供网络使用。"""
-    points = env.points_world()
+    points = env.points_world(frame)
     if len(points) < 512:
         raise ValueError(f"杯面深度点不足，仅有 {len(points)} 个点")
 
